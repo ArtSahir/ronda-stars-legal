@@ -124,6 +124,7 @@
       <li><strong>Installation identifiers:</strong> random identifiers that Google Firebase creates for this installation of the App, used for crash reports, analytics and notifications. Reinstalling the App creates new ones.</li>
       <li><strong>Advertising ID</strong> of your device, used by Google AdMob and its mediation partner Unity Ads to serve and measure ads (see <a href="#ads">Advertising</a>), and by Google Analytics for Firebase.</li>
       <li><strong>App and device integrity verdicts</strong> from the Google Play Integrity API (see <a href="#security-integrity">Security and anti-cheat</a>).</li>
+      <li><strong>Delivery of sign-in codes:</strong> if you ask for a one-time sign-in code, the service that sends that e-mail for us (Brevo) records your e-mail address, the time, and whether the message was delivered and opened.</li>
       <li><strong>IP address and connection data</strong>, processed by the servers the App talks to (our database and authentication provider, our game server, the host of our store artwork, and Google services) to deliver the service and protect it from abuse. Our authentication provider keeps the IP address and the type of device or app of a sign-in with your sign-in session, and our providers keep short technical logs (see <a href="#retention">How long we keep information</a>).</li>
     </ul>
 
@@ -179,6 +180,7 @@
         <tr><th>Provider</th><th>What it does for the App</th><th>Their policy</th></tr>
         <tr><td><strong>Supabase</strong></td><td>Hosts our database and our authentication service (Google Sign-In and one-time sign-in codes). Holds your sign-in record, profile, progress and social data.</td><td><a href="https://supabase.com/privacy" target="_blank" rel="noopener">Read Supabase’s Privacy Policy</a></td></tr>
         <tr><td><strong>Fly.io</strong></td><td>Hosts our real-time game server that runs online matches and relays chat and gifts between players.</td><td><a href="https://fly.io/legal/privacy-policy/" target="_blank" rel="noopener">Read Fly.io’s Privacy Policy</a></td></tr>
+        <tr><td><strong>Brevo</strong></td><td>Delivers the e-mail that carries your one-time sign-in code, if you ask for one. It receives your e-mail address and that message, and records whether the message was delivered and opened.</td><td><a href="https://www.brevo.com/legal/privacypolicy/" target="_blank" rel="noopener">Read Brevo’s Privacy Policy</a></td></tr>
         <tr><td><strong>GitHub</strong> (GitHub Pages)</td><td>Hosts the store artwork the App downloads, and these web pages. It receives no account data from us; like any web host it sees the IP address of the device that downloads a file, and logs it for security.</td><td><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Read GitHub’s Privacy Statement</a></td></tr>
         <tr><td><strong>Google Firebase</strong> (Crashlytics, Analytics, Cloud Messaging)</td><td>Crash reports, usage analytics and push notifications.</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Read Firebase’s Privacy and Security overview</a></td></tr>
         <tr><td><strong>Google AdMob</strong></td><td>Serves and measures the ads shown in the App, together with its advertising partners.</td><td><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Read AdMob’s privacy and security guidance</a></td></tr>
@@ -258,6 +260,7 @@
         <tr><td>Crash reports and analytics</td><td>Kept by Google according to Firebase’s retention settings: crash data for 90 days (in online mode linked to your player code), analytics for up to 14 months (aggregated, not linked to your account).</td></tr>
         <tr><td>Sign-in record (e-mail, Google account name and picture link, sign-in sessions)</td><td>Deleted together with the account, immediately.</td></tr>
         <tr><td>Technical and security logs of our hosting providers Supabase and Fly.io (requests, errors, sign-ins; they can carry an account identifier, an e-mail address or an IP address)</td><td>At most 30 days, then deleted automatically.</td></tr>
+        <tr><td>Delivery records of sign-in-code e-mails at Brevo (your e-mail address, the time, and whether the message was delivered and opened)</td><td>Until we delete them from Brevo’s log. Deleting your account does not remove them by itself; e-mail us and we delete yours.</td></tr>
         <tr><td>Abuse-prevention record (only if the account was banned): a one-way hash of the sign-in e-mail and the ban reason, so the ban cannot be evaded by re-registering</td><td>Until the ban ends; for a permanent ban, for as long as it stands.</td></tr>
       </table>
     </div>
@@ -265,7 +268,7 @@
 
   <section id="deletion">
     <h2>13. Deleting your account and data</h2>
-    <p>You can delete your account yourself at any time from <strong>Settings → Account → Delete Account</strong> inside the App. This immediately and permanently erases your sign-in record (including your e-mail address), your profile, progress, items, friends, requests, blocks, invitations, gift history, match history, support requests, reports and notification token from our servers, and signs you out. Match settlement records and technical logs follow within 30 days, as listed above.</p>
+    <p>You can delete your account yourself at any time from <strong>Settings → Account → Delete Account</strong> inside the App. This immediately and permanently erases your sign-in record (including your e-mail address), your profile, progress, items, friends, requests, blocks, invitations, gift history, match history, support requests, reports and notification token from our servers, and signs you out. Match settlement records and technical logs follow within 30 days, as listed above. If you ever asked for a one-time sign-in code, the delivery record of that e-mail stays at Brevo until we delete it there; e-mail us and we delete yours.</p>
     <p>You can also ask us by e-mail. The full steps, and exactly what is deleted and what is kept, are on the <a href="data-deletion.html">Data Deletion Request</a> page.</p>
     <div class="note"><b>Please note:</b> deletion is permanent. Coins, gems, cosmetics and progress cannot be restored afterwards.</div>
   </section>
