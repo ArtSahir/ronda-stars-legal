@@ -18,7 +18,7 @@
     <h1>Data Deletion Request</h1>
     <div class="meta">
       <span><b>Developer:</b> CONPLY</span>
-      <span><b>Last updated:</b> November 7, 2026</span>
+      <span><b>Last updated:</b> December 21, 2026</span>
       <span><b>Response time:</b> within 30 days</span>
     </div>
   </div>
@@ -58,11 +58,12 @@
     <p>This is the fastest way. It works only while you are signed in with the Google account you want to delete.</p>
     <ol class="steps">
       <li>Open <strong>Ronda STARS Online</strong> and go to <strong>Settings</strong> (the gear icon).</li>
-      <li>In the <strong>Account</strong> section, tap <strong>Delete account</strong>.</li>
-      <li>Read the warning and tap <strong>Confirm</strong>. The button is disabled until you confirm, so it cannot be tapped by accident.</li>
+      <li>In the <strong>Account</strong> section, tap <strong>Delete Account</strong>. A question opens under the button; nothing is deleted yet.</li>
+      <li>Read it and tap <strong>Delete Forever</strong>, or <strong>Cancel</strong> to keep your account.</li>
       <li>Your sign-in record, your profile and all the data listed in section 3 are erased <strong>immediately and permanently</strong> from our servers, and the app signs you out. You can keep playing as a guest or create a new account later.</li>
     </ol>
     <div class="note"><b>This cannot be undone.</b> Coins, gems, cosmetics, friends, ranking and all progress are lost permanently.</div>
+    <p>The same <strong>Delete Forever</strong> button is also in <strong>Settings → About the App → Data Deletion</strong>, next to a summary of what we store.</p>
     <p>If your account is banned, the app shows the ban screen instead of Settings. That screen has a <strong>Request account and data deletion</strong> link to this page: use the e-mail request below and we will delete the account the same way.</p>
   </section>
 
@@ -83,14 +84,14 @@
     <div class="tablewrap">
       <table>
         <tr><th>Category</th><th>Data erased</th></tr>
-        <tr><td><strong>Profile</strong></td><td>Username, e-mail address, player code, avatar and frame, country, language, level and experience.</td></tr>
-        <tr><td><strong>Economy and items</strong></td><td>Coins, gems, owned and equipped avatars, frames, tables and card decks, received gifts.</td></tr>
-        <tr><td><strong>Progress and competitions</strong></td><td>Statistics, weekly ranking points and last rank, season pass progress, elite challenge progress, missions, achievements and claimed rewards.</td></tr>
-        <tr><td><strong>Social</strong></td><td>Friends list, sent and received friend requests, match invitations, blocked players, online presence.</td></tr>
-        <tr><td><strong>Activity</strong></td><td>Your match history, gift history (sent and received), stickers you sent and their gem cost, matchmaking records, reports you submitted or that were submitted about you.</td></tr>
+        <tr><td><strong>Profile</strong></td><td>Username (and an earlier one, if we had to replace it), e-mail address, player code, avatar and frame, country, language, level and experience, choices in Privacy controls.</td></tr>
+        <tr><td><strong>Economy and items</strong></td><td>Coins, gems, owned and equipped avatars, frames, tables and card decks, what you bought with gems, received gifts, rewarded-ad records.</td></tr>
+        <tr><td><strong>Progress and competitions</strong></td><td>Statistics, popularity, weekly ranking points, last week’s points and rank, weekly prizes, season pass progress, elite challenge progress, missions, achievements, chests and claimed rewards, Ronda Sleight rounds.</td></tr>
+        <tr><td><strong>Social</strong></td><td>Friends list, sent and received friend requests, match and Ronda Cafe invitations, “Remind me” knocks, blocked players, online presence.</td></tr>
+        <tr><td><strong>Activity</strong></td><td>Your match history, gift history (sent and received), matchmaking records, support requests, messages from our team to you, reports you submitted or that were submitted about you (with any chat message copied into them).</td></tr>
         <tr><td><strong>Chat</strong></td><td>Your Ronda Cafe chat messages still on our servers, and any chat mute (with its reason) on your account. In-match chat is never stored.</td></tr>
         <tr><td><strong>Device</strong></td><td>Push notification token.</td></tr>
-        <tr><td><strong>Sign-in</strong></td><td>The authentication record holding your Google e-mail is deleted at the same moment.</td></tr>
+        <tr><td><strong>Sign-in</strong></td><td>The authentication record (your Google e-mail address, account name and picture link, and your sign-in sessions) is deleted at the same moment.</td></tr>
       </table>
     </div>
     <p>Your name simply disappears from other players’ friends lists and from the rankings.</p>
@@ -103,9 +104,10 @@
         <tr><th>Data</th><th>Why it is kept</th><th>For how long</th></tr>
         <tr><td>Crash reports and usage analytics</td><td>Held by Google Firebase. Analytics are aggregated and not linked to your account. A crash report from online mode carries your player code, which no longer leads to any account once it is deleted</td><td>Per Firebase’s retention: crash data 90 days, analytics up to 14 months</td></tr>
         <tr><td>Other players’ match history</td><td>The players you played with keep their own record of those matches, which shows your name and avatar as they were at the table</td><td>Deleted automatically 30 days after each match</td></tr>
-        <tr><td>Reported chat messages</td><td>A message that another player reported is copied into that report for review</td><td>Until the report is resolved; reports about you are deleted with your account</td></tr>
-        <tr><td>Advertising data</td><td>Processed by Google AdMob and its mediation partner Unity Ads under their own policies using your device’s Advertising ID, not your account</td><td>See <a href="privacy-policy.html#ads">Advertising in the Privacy Policy</a>; you can reset the Advertising ID on your device</td></tr>
-        <tr><td>Abuse-prevention record</td><td>Only if the account was banned: a one-way hash of the sign-in e-mail and the ban reason, so the ban cannot be evaded by re-registering. It cannot be used to identify you otherwise.</td><td>Only as long as necessary for that purpose</td></tr>
+        <tr><td>Match settlement records</td><td>The coins and gems each match moved and the stickers sent in it, under a random account identifier — no name, e-mail address or player code. They make sure that no match is settled twice, and the identifier leads to no account once yours is deleted</td><td>Deleted automatically 30 days after each match</td></tr>
+        <tr><td>Technical and security logs</td><td>Our hosting providers (Supabase, Fly.io) keep short logs of requests, errors and sign-ins to run and protect the service. They can carry an account identifier, an e-mail address or an IP address</td><td>Deleted automatically within 30 days</td></tr>
+        <tr><td>Advertising data</td><td>Processed by Google AdMob and its mediation partner Unity Ads under their own policies using your device’s Advertising ID, not your account. When a rewarded ad is verified, AdMob also receives your random account identifier with that reward; it leads to no account once yours is deleted</td><td>See <a href="privacy-policy.html#ads">Advertising in the Privacy Policy</a>; you can reset the Advertising ID on your device</td></tr>
+        <tr><td>Abuse-prevention record</td><td>Only if the account was banned: a one-way hash of the sign-in e-mail and the ban reason, so the ban cannot be evaded by re-registering. It cannot be used to identify you otherwise.</td><td>Until the ban ends; for a permanent ban, for as long as it stands</td></tr>
         <tr><td>Data we must keep by law</td><td>Legal obligations or an ongoing dispute</td><td>For the period the law requires</td></tr>
       </table>
     </div>
@@ -117,16 +119,16 @@
     <p>You do not have to delete the whole account to remove specific data:</p>
     <ul>
       <li><strong>Friends and requests:</strong> remove a friend or cancel a request from the Friends screen.</li>
-      <li><strong>Blocked players:</strong> unblock from the player’s profile card.</li>
+      <li><strong>Blocked players:</strong> unblock them in <strong>Privacy controls</strong> (the shield button on the Online page) or from the player’s profile card.</li>
       <li><strong>Push notification token:</strong> turn notifications off in Settings, or sign out.</li>
-      <li><strong>Profile details:</strong> change your username, avatar or country in <strong>Profile → Edit</strong>, and the language in <strong>Settings</strong>.</li>
+      <li><strong>Profile details:</strong> change your username, avatar or country in <strong>Profile → Edit Profile</strong>, and the language in <strong>Settings</strong>.</li>
       <li><strong>Anything else</strong> (for example your gift history): e-mail us as in section 2 and say which data you want removed. We will do so unless we need it for the reasons in section 4.</li>
     </ul>
   </section>
 
   <section id="guest">
     <h2>6. Guest mode</h2>
-    <p>If you play as a guest without signing in, none of your game data is on our servers — only a support request, if you send one (the name, e-mail address and message you typed). E-mail us from that address to have it deleted; otherwise it is deleted automatically 180 days after it is answered or closed. Everything else (name, avatar, coins, settings, offline progress) is stored only on your phone. To delete it, clear the app’s storage in your device settings or uninstall the app. Ads, usage analytics and crash reports also work in guest mode; they are tied to your device, not to an account (see section 4).</p>
+    <p>If you play as a guest without signing in, none of your game data is on our servers — only a support request, if you send one (the name, e-mail address and message you typed). E-mail us from that address to have it deleted; otherwise, once it is answered or closed, it is deleted automatically 180 days after you sent it. Everything else (name, avatar, coins, settings, offline progress) is stored only on your phone. To delete it, clear the app’s storage in your device settings or uninstall the app. Ads, usage analytics and crash reports also work in guest mode; they are tied to your device, not to an account (see section 4).</p>
   </section>
 
   <section id="faq">
