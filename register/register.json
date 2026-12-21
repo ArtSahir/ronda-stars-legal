@@ -1,0 +1,2389 @@
+{
+ "owner": "CONPLY",
+ "work": "Ronda STARS Online",
+ "contact": "userconplay@gmail.com",
+ "registered": "2026-12-21T03:00:55Z",
+ "count": 227,
+ "bytes": 21507642,
+ "sums": "SHA256SUMS.txt",
+ "sums_sha256": "fd242fad1ca2ead74f29f82bc27dd593ef8738bd261662914a22ab23de754220",
+ "parts": [
+  {
+   "key": "icon",
+   "en": "App icon",
+   "ar": "أيقونة التطبيق"
+  },
+  {
+   "key": "start",
+   "en": "Start screen",
+   "ar": "شاشة البداية"
+  },
+  {
+   "key": "home",
+   "en": "Home",
+   "ar": "الرئيسية"
+  },
+  {
+   "key": "play-online",
+   "en": "Play Online",
+   "ar": "اللعب أونلاين"
+  },
+  {
+   "key": "cards",
+   "en": "Cards and table",
+   "ar": "الأوراق والطاولة"
+  },
+  {
+   "key": "backgrounds",
+   "en": "Backgrounds",
+   "ar": "الخلفيات"
+  },
+  {
+   "key": "tables",
+   "en": "Tables",
+   "ar": "الطاولات"
+  },
+  {
+   "key": "portraits",
+   "en": "Portraits",
+   "ar": "الصور الرمزية"
+  },
+  {
+   "key": "levels",
+   "en": "Level portraits and frames",
+   "ar": "صور المستويات وإطاراتها"
+  },
+  {
+   "key": "profile",
+   "en": "Profile",
+   "ar": "الملف"
+  },
+  {
+   "key": "ranking",
+   "en": "Weekly Ranking",
+   "ar": "الترتيب الأسبوعي"
+  },
+  {
+   "key": "elite",
+   "en": "Elite matches",
+   "ar": "مباريات النخبة"
+  },
+  {
+   "key": "rewards",
+   "en": "Rewards",
+   "ar": "المكافآت"
+  },
+  {
+   "key": "weekly-rewards",
+   "en": "Weekly rewards",
+   "ar": "الجوائز الأسبوعية"
+  },
+  {
+   "key": "season",
+   "en": "Season",
+   "ar": "الموسم"
+  },
+  {
+   "key": "cafe",
+   "en": "Ronda Cafe",
+   "ar": "مقهى الروندا"
+  },
+  {
+   "key": "sleight",
+   "en": "Ronda Sleight",
+   "ar": "روندا الخفة"
+  },
+  {
+   "key": "notifications",
+   "en": "Notifications",
+   "ar": "الإشعارات"
+  },
+  {
+   "key": "gifts",
+   "en": "Gifts",
+   "ar": "الهدايا"
+  },
+  {
+   "key": "stickers",
+   "en": "Stickers",
+   "ar": "الملصقات"
+  },
+  {
+   "key": "icons",
+   "en": "Coins, gems and icons",
+   "ar": "العملات والجواهر والأيقونات"
+  }
+ ],
+ "files": [
+  {
+   "part": "icon",
+   "name": "ic_launcher.webp",
+   "path": "icon/ic_launcher.webp",
+   "bytes": 44050,
+   "width": 192,
+   "height": 192,
+   "sha256": "93167c01de5a047c325a0b4f4ddc60b20bb66b49e4074c7ea0e6a7b98b460660",
+   "thumb": "93167c01de5a047c325a0b4f.webp"
+  },
+  {
+   "part": "start",
+   "name": "start_bg.webp",
+   "path": "start/start_bg.webp",
+   "bytes": 238662,
+   "width": 1280,
+   "height": 2274,
+   "sha256": "90cfdca457d46d4af8e3c056d8f2d1e09440f43b10069de639845620ab066a79",
+   "thumb": "90cfdca457d46d4af8e3c056.webp"
+  },
+  {
+   "part": "home",
+   "name": "game_home_bg.webp",
+   "path": "home/game_home_bg.webp",
+   "bytes": 406614,
+   "width": 1280,
+   "height": 2856,
+   "sha256": "1bfdde57ae57ba80d8c8d3cd2271edf48722a34cc22247e43d7300deba0479f5",
+   "thumb": "1bfdde57ae57ba80d8c8d3cd.webp"
+  },
+  {
+   "part": "home",
+   "name": "home2_atlas.webp",
+   "path": "home/home2_atlas.webp",
+   "bytes": 421906,
+   "width": 1771,
+   "height": 794,
+   "sha256": "5b743a08fb73da2e121c8ed3178445099f2c6f87154a35896ed4ed350429a1d4",
+   "thumb": "5b743a08fb73da2e121c8ed3.webp"
+  },
+  {
+   "part": "home",
+   "name": "home_atlas.webp",
+   "path": "home/home_atlas.webp",
+   "bytes": 273338,
+   "width": 1107,
+   "height": 2080,
+   "sha256": "d5766a331701c22f459c176352dd20a3b239b3b42c02033def21ffe22d6ea27b",
+   "thumb": "d5766a331701c22f459c1763.webp"
+  },
+  {
+   "part": "home",
+   "name": "home_bg.webp",
+   "path": "home/home_bg.webp",
+   "bytes": 19774,
+   "width": 1080,
+   "height": 1920,
+   "sha256": "f8d84ade5f8be449bf769a1e41c751b8369b93003a7c8aa157f69af72959007f",
+   "thumb": "f8d84ade5f8be449bf769a1e.webp"
+  },
+  {
+   "part": "home",
+   "name": "nav_home.webp",
+   "path": "home/nav_home.webp",
+   "bytes": 15122,
+   "width": 256,
+   "height": 244,
+   "sha256": "847b77d703e097869c3f725da5b2143c2d8495e6c03e7269259d7f01f9ecac19",
+   "thumb": "847b77d703e097869c3f725d.webp"
+  },
+  {
+   "part": "home",
+   "name": "nav_online.webp",
+   "path": "home/nav_online.webp",
+   "bytes": 23766,
+   "width": 238,
+   "height": 256,
+   "sha256": "4b45f16ed9f56f701fc82658654d761be521428dcecbdb32c491c64e9cd08a28",
+   "thumb": "4b45f16ed9f56f701fc82658.webp"
+  },
+  {
+   "part": "home",
+   "name": "nav_profile.webp",
+   "path": "home/nav_profile.webp",
+   "bytes": 18278,
+   "width": 247,
+   "height": 256,
+   "sha256": "6a47f3bbbedfbf552344e2acf492e4d36582574cb4585049c1f7f2679eaafe73",
+   "thumb": "6a47f3bbbedfbf552344e2ac.webp"
+  },
+  {
+   "part": "home",
+   "name": "nav_rank.webp",
+   "path": "home/nav_rank.webp",
+   "bytes": 22186,
+   "width": 256,
+   "height": 238,
+   "sha256": "2c2a989d5eb84b916eb2e2d766954f185507cef0f66d265ad3ae98987e38fd34",
+   "thumb": "2c2a989d5eb84b916eb2e2d7.webp"
+  },
+  {
+   "part": "home",
+   "name": "top_bar.webp",
+   "path": "home/top_bar.webp",
+   "bytes": 40870,
+   "width": 1265,
+   "height": 246,
+   "sha256": "c393acd78c36cff44b86c46422481ea64586c96733f26d5f02ef4dc337adf438",
+   "thumb": "c393acd78c36cff44b86c464.webp"
+  },
+  {
+   "part": "play-online",
+   "name": "entry_5m.webp",
+   "path": "play-online/entry_5m.webp",
+   "bytes": 7274,
+   "width": 103,
+   "height": 98,
+   "sha256": "ba91bb8d1e39bd7da2c5ebc8f6b80f102d70c1d312b2c1091361b2756a3f5eb0",
+   "thumb": "ba91bb8d1e39bd7da2c5ebc8.webp"
+  },
+  {
+   "part": "play-online",
+   "name": "entry_10m.webp",
+   "path": "play-online/entry_10m.webp",
+   "bytes": 7864,
+   "width": 103,
+   "height": 98,
+   "sha256": "09516c95cebc35867fd6608201aaec48cf830ddfbda694b2eed835b727dd94a9",
+   "thumb": "09516c95cebc35867fd66082.webp"
+  },
+  {
+   "part": "play-online",
+   "name": "invite_1v1.webp",
+   "path": "play-online/invite_1v1.webp",
+   "bytes": 34786,
+   "width": 434,
+   "height": 214,
+   "sha256": "ba3c6bb624212169424c594ca3f8732dcdcfed13f7f8f56548bf7d5e88e6c010",
+   "thumb": "ba3c6bb624212169424c594c.webp"
+  },
+  {
+   "part": "play-online",
+   "name": "invite_2v2.webp",
+   "path": "play-online/invite_2v2.webp",
+   "bytes": 30620,
+   "width": 463,
+   "height": 193,
+   "sha256": "71486611f601fe5273166f1ce118e83b9980b74ca867f8ee7eb10a57fc67e340",
+   "thumb": "71486611f601fe5273166f1c.webp"
+  },
+  {
+   "part": "play-online",
+   "name": "invite_entry_1.webp",
+   "path": "play-online/invite_entry_1.webp",
+   "bytes": 2508,
+   "width": 70,
+   "height": 64,
+   "sha256": "1d549dbf5fe17b3d7d8673fd4f45a0ddd18e55db47cc192c2d727112538c09ca",
+   "thumb": "1d549dbf5fe17b3d7d8673fd.webp"
+  },
+  {
+   "part": "play-online",
+   "name": "invite_entry_2.webp",
+   "path": "play-online/invite_entry_2.webp",
+   "bytes": 3040,
+   "width": 78,
+   "height": 73,
+   "sha256": "780ad01a7e1b66a3d988b46c3217085577471bad55076775a6d07d25dd1d7cdf",
+   "thumb": "780ad01a7e1b66a3d988b46c.webp"
+  },
+  {
+   "part": "play-online",
+   "name": "invite_entry_3.webp",
+   "path": "play-online/invite_entry_3.webp",
+   "bytes": 3550,
+   "width": 89,
+   "height": 83,
+   "sha256": "8a3deb0a6f25e79a17d5b74cc480f1474bdba85848f3d534492b3af62ba4739d",
+   "thumb": "8a3deb0a6f25e79a17d5b74c.webp"
+  },
+  {
+   "part": "play-online",
+   "name": "invite_entry_4.webp",
+   "path": "play-online/invite_entry_4.webp",
+   "bytes": 4596,
+   "width": 103,
+   "height": 98,
+   "sha256": "8c4904a17c9305e62662a33b73cd32fed4f82206d45802edcf32bcf784c320eb",
+   "thumb": "8c4904a17c9305e62662a33b.webp"
+  },
+  {
+   "part": "play-online",
+   "name": "invite_entry_5.webp",
+   "path": "play-online/invite_entry_5.webp",
+   "bytes": 6102,
+   "width": 118,
+   "height": 111,
+   "sha256": "a3c0493887f0f5948506771c729b41485719a5e6a496970c3cb1ca5477966838",
+   "thumb": "a3c0493887f0f5948506771c.webp"
+  },
+  {
+   "part": "play-online",
+   "name": "search_atlas.webp",
+   "path": "play-online/search_atlas.webp",
+   "bytes": 123520,
+   "width": 1024,
+   "height": 569,
+   "sha256": "e312992a2343c8fe06e508789f9a75009250758de82b91f393f9d0615223a40d",
+   "thumb": "e312992a2343c8fe06e50878.webp"
+  },
+  {
+   "part": "play-online",
+   "name": "stage_atlas.webp",
+   "path": "play-online/stage_atlas.webp",
+   "bytes": 424146,
+   "width": 909,
+   "height": 1757,
+   "sha256": "0b04cf7599b37a9c9ef3c982184550ff28f3d7a26b35f7292d06f3ddc59ece32",
+   "thumb": "0b04cf7599b37a9c9ef3c982.webp"
+  },
+  {
+   "part": "cards",
+   "name": "cards_sprite.webp",
+   "path": "cards/cards_sprite.webp",
+   "bytes": 398056,
+   "width": 3000,
+   "height": 2310,
+   "sha256": "72fa70334b5c1a962eefcca3c1064464c4b20d1f049bf64b746e6182b4ec13b8",
+   "thumb": "72fa70334b5c1a962eefcca3.webp"
+  },
+  {
+   "part": "cards",
+   "name": "deck_pile.webp",
+   "path": "cards/deck_pile.webp",
+   "bytes": 190534,
+   "width": 291,
+   "height": 573,
+   "sha256": "6dbdb9868e44dec178a4b870f7f30b8eacd6422777b2f09271efc1d3fb692f89",
+   "thumb": "6dbdb9868e44dec178a4b870.webp"
+  },
+  {
+   "part": "cards",
+   "name": "deck_pile_empty.webp",
+   "path": "cards/deck_pile_empty.webp",
+   "bytes": 165182,
+   "width": 291,
+   "height": 573,
+   "sha256": "ccede9a67ad33edbd56fee861ac7fa50a439208651d0928256616d0a6c5d1afe",
+   "thumb": "ccede9a67ad33edbd56fee86.webp"
+  },
+  {
+   "part": "cards",
+   "name": "game_atlas.webp",
+   "path": "cards/game_atlas.webp",
+   "bytes": 300958,
+   "width": 1271,
+   "height": 3174,
+   "sha256": "7256bdd1453a44a5efe54a9f8e0b4f782a4ccd2da2cc4d6b338a362d05703adf",
+   "thumb": "7256bdd1453a44a5efe54a9f.webp"
+  },
+  {
+   "part": "backgrounds",
+   "name": "game_bg_blue.webp",
+   "path": "backgrounds/game_bg_blue.webp",
+   "bytes": 69406,
+   "width": 1086,
+   "height": 1448,
+   "sha256": "c07c5cfaa4af4be9fbd0d5fde2f00e97d22cf63680ed458cb8f53e9114ebe1f2",
+   "thumb": "c07c5cfaa4af4be9fbd0d5fd.webp"
+  },
+  {
+   "part": "backgrounds",
+   "name": "game_bg_bronze.webp",
+   "path": "backgrounds/game_bg_bronze.webp",
+   "bytes": 105470,
+   "width": 1086,
+   "height": 1448,
+   "sha256": "8d66ce6191114f4023136bd7573ae7ac9711dd473191d375eb8453dbe80723d0",
+   "thumb": "8d66ce6191114f4023136bd7.webp"
+  },
+  {
+   "part": "backgrounds",
+   "name": "game_bg_green.webp",
+   "path": "backgrounds/game_bg_green.webp",
+   "bytes": 84042,
+   "width": 1086,
+   "height": 1448,
+   "sha256": "eec0ae7d51dd764acb83ba52eb52d3795b2df3fb885b4c4230e7d93fdaefcc77",
+   "thumb": "eec0ae7d51dd764acb83ba52.webp"
+  },
+  {
+   "part": "backgrounds",
+   "name": "game_bg_planks.webp",
+   "path": "backgrounds/game_bg_planks.webp",
+   "bytes": 154418,
+   "width": 1086,
+   "height": 1448,
+   "sha256": "62ac933ba88d3f9867f759192358ed1cc3727b229225fa19f8262f0e934f8efa",
+   "thumb": "62ac933ba88d3f9867f75919.webp"
+  },
+  {
+   "part": "backgrounds",
+   "name": "game_bg_purple.webp",
+   "path": "backgrounds/game_bg_purple.webp",
+   "bytes": 96748,
+   "width": 1086,
+   "height": 1448,
+   "sha256": "f0181611f78fae764cb14e2f9141f1e5158f7aea69174b1c7036addbd46fca93",
+   "thumb": "f0181611f78fae764cb14e2f.webp"
+  },
+  {
+   "part": "backgrounds",
+   "name": "game_bg_sapphire.webp",
+   "path": "backgrounds/game_bg_sapphire.webp",
+   "bytes": 114666,
+   "width": 1086,
+   "height": 1448,
+   "sha256": "642f657367ef403823430f069ec34daebcca481e951214cdee9c0536a55cd69a",
+   "thumb": "642f657367ef403823430f06.webp"
+  },
+  {
+   "part": "backgrounds",
+   "name": "game_bg_stone.webp",
+   "path": "backgrounds/game_bg_stone.webp",
+   "bytes": 117928,
+   "width": 1086,
+   "height": 1448,
+   "sha256": "14895c643db79d09f6be51576216730aa3a359b05ef79a68427117a2a2a60512",
+   "thumb": "14895c643db79d09f6be5157.webp"
+  },
+  {
+   "part": "tables",
+   "name": "table_pages/classic_thumb.webp",
+   "path": "tables/table_pages/classic_thumb.webp",
+   "bytes": 39342,
+   "width": 662,
+   "height": 479,
+   "sha256": "c2507353cf3cd2f843d581a90ea025e3c8d856b290b5b6636ae331cdec5d9ac7",
+   "thumb": "c2507353cf3cd2f843d581a9.webp"
+  },
+  {
+   "part": "tables",
+   "name": "table_pages/forest/hand_front.webp",
+   "path": "tables/table_pages/forest/hand_front.webp",
+   "bytes": 64186,
+   "width": 689,
+   "height": 412,
+   "sha256": "a893895dccef7e92735bc498bda9ce5a29110d7d9da8a804d0f98fb7d949d391",
+   "thumb": "a893895dccef7e92735bc498.webp"
+  },
+  {
+   "part": "tables",
+   "name": "table_pages/forest/phone.webp",
+   "path": "tables/table_pages/forest/phone.webp",
+   "bytes": 686542,
+   "width": 1280,
+   "height": 2856,
+   "sha256": "472c5c6cf85361480d163605cf87fd6583e86af72882c1bfe33c39913d3be7dc",
+   "thumb": "472c5c6cf85361480d163605.webp"
+  },
+  {
+   "part": "tables",
+   "name": "table_pages/forest/wide.webp",
+   "path": "tables/table_pages/forest/wide.webp",
+   "bytes": 1274642,
+   "width": 2142,
+   "height": 2856,
+   "sha256": "4a32f00f6f2213d86d30a6f84f263ed62249651d91bdc54271ec03207b1e329d",
+   "thumb": "4a32f00f6f2213d86d30a6f8.webp"
+  },
+  {
+   "part": "tables",
+   "name": "table_pages/river/hand_front.webp",
+   "path": "tables/table_pages/river/hand_front.webp",
+   "bytes": 30180,
+   "width": 611,
+   "height": 357,
+   "sha256": "cf97cf1d6ea986d80490b1a1069aaa8a3fc6592f3d8cf14968c18657e086c4d1",
+   "thumb": "cf97cf1d6ea986d80490b1a1.webp"
+  },
+  {
+   "part": "tables",
+   "name": "table_pages/river/phone.webp",
+   "path": "tables/table_pages/river/phone.webp",
+   "bytes": 582244,
+   "width": 1280,
+   "height": 2856,
+   "sha256": "0765ffdeba337ed4d24ab1541907a1836f9f73d11d7cec1ea2604e9cd524d3f5",
+   "thumb": "0765ffdeba337ed4d24ab154.webp"
+  },
+  {
+   "part": "tables",
+   "name": "table_pages/river/wide.webp",
+   "path": "tables/table_pages/river/wide.webp",
+   "bytes": 1123986,
+   "width": 2142,
+   "height": 2856,
+   "sha256": "a5b9cf948d5fc85155b6d52cf39dc28f60e867f7f4310a33959bbb1a3040a901",
+   "thumb": "a5b9cf948d5fc85155b6d52c.webp"
+  },
+  {
+   "part": "tables",
+   "name": "table_pages/sea/hand_front.webp",
+   "path": "tables/table_pages/sea/hand_front.webp",
+   "bytes": 22862,
+   "width": 571,
+   "height": 372,
+   "sha256": "05b04109614fda8c879dab282767e97b810a741e5b2da03b427f3ca0a4fb345e",
+   "thumb": "05b04109614fda8c879dab28.webp"
+  },
+  {
+   "part": "tables",
+   "name": "table_pages/sea/phone.webp",
+   "path": "tables/table_pages/sea/phone.webp",
+   "bytes": 160610,
+   "width": 1280,
+   "height": 2856,
+   "sha256": "720f85691066c59eb3424f4d15a0f845035c9c49328b85dd92239f1748bc27b0",
+   "thumb": "720f85691066c59eb3424f4d.webp"
+  },
+  {
+   "part": "tables",
+   "name": "table_pages/sea/wide.webp",
+   "path": "tables/table_pages/sea/wide.webp",
+   "bytes": 483102,
+   "width": 2142,
+   "height": 2856,
+   "sha256": "66af72b5654f88328a66688076e92ed07d7235d40dd6acd7995f2d4886aeb9d7",
+   "thumb": "66af72b5654f88328a666880.webp"
+  },
+  {
+   "part": "tables",
+   "name": "table_pages/stadium/hand_front.webp",
+   "path": "tables/table_pages/stadium/hand_front.webp",
+   "bytes": 52522,
+   "width": 610,
+   "height": 407,
+   "sha256": "483003078a64c2f6f4b8fafdef752b9b973c8141879529d600aa6d6b018fca71",
+   "thumb": "483003078a64c2f6f4b8fafd.webp"
+  },
+  {
+   "part": "tables",
+   "name": "table_pages/stadium/phone.webp",
+   "path": "tables/table_pages/stadium/phone.webp",
+   "bytes": 403808,
+   "width": 1280,
+   "height": 2856,
+   "sha256": "81724a0d0305d5c47636c7964c1fd4cfa0b4bfce32a36b5d6771f84e11a0e58c",
+   "thumb": "81724a0d0305d5c47636c796.webp"
+  },
+  {
+   "part": "tables",
+   "name": "table_pages/stadium/wide.webp",
+   "path": "tables/table_pages/stadium/wide.webp",
+   "bytes": 955008,
+   "width": 2142,
+   "height": 2856,
+   "sha256": "757ec0853a88bdcae13f007b60c6976e6e926aa1f127ae3aed3060250b55663e",
+   "thumb": "757ec0853a88bdcae13f007b.webp"
+  },
+  {
+   "part": "portraits",
+   "name": "avatars/atlas.webp",
+   "path": "portraits/avatars/atlas.webp",
+   "bytes": 605988,
+   "width": 1920,
+   "height": 1181,
+   "sha256": "375387af2d14437b8cfacfbdfb28608c669698db2eb782ab03d97169e87448bd",
+   "thumb": "375387af2d14437b8cfacfbd.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/101.webp",
+   "path": "levels/lv/avatars/101.webp",
+   "bytes": 20606,
+   "width": 256,
+   "height": 256,
+   "sha256": "813f937b848064b5b0f46e958eaba562727a6c1e17927b2a392c2b05f8d2c5d7",
+   "thumb": "813f937b848064b5b0f46e95.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/102.webp",
+   "path": "levels/lv/avatars/102.webp",
+   "bytes": 19322,
+   "width": 256,
+   "height": 256,
+   "sha256": "154240cfc0690bdd8141c4897f0b5082f02a8979cdde31736f9633ea2e9048ab",
+   "thumb": "154240cfc0690bdd8141c489.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/103.webp",
+   "path": "levels/lv/avatars/103.webp",
+   "bytes": 19674,
+   "width": 256,
+   "height": 256,
+   "sha256": "6204696055545e0033b57252a8cdb796afcf01b9b0e69e49ee70ffde5521245f",
+   "thumb": "6204696055545e0033b57252.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/104.webp",
+   "path": "levels/lv/avatars/104.webp",
+   "bytes": 20350,
+   "width": 256,
+   "height": 256,
+   "sha256": "9877cc910d8438bb9c8afe65dcc6a2b8588edc0ea7c2017ce9743a801af43086",
+   "thumb": "9877cc910d8438bb9c8afe65.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/105.webp",
+   "path": "levels/lv/avatars/105.webp",
+   "bytes": 26534,
+   "width": 256,
+   "height": 256,
+   "sha256": "ed7eddb3a74accfed7d97ace6c2dd90cc48a19f68690f79f1aefa693711cd588",
+   "thumb": "ed7eddb3a74accfed7d97ace.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/106.webp",
+   "path": "levels/lv/avatars/106.webp",
+   "bytes": 21004,
+   "width": 256,
+   "height": 256,
+   "sha256": "c876f8a6ccdedb3825926539e9025dccff4f32a7694dfb3a60f0bd23b0c297ea",
+   "thumb": "c876f8a6ccdedb3825926539.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/107.webp",
+   "path": "levels/lv/avatars/107.webp",
+   "bytes": 25914,
+   "width": 256,
+   "height": 256,
+   "sha256": "48a5e03f5f64848337143be51a4e0e1b6f01e8bf70409c87a83c6733b265e088",
+   "thumb": "48a5e03f5f64848337143be5.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/108.webp",
+   "path": "levels/lv/avatars/108.webp",
+   "bytes": 23082,
+   "width": 256,
+   "height": 256,
+   "sha256": "65a123285d09fa5695e6a71df2d290eee2eb95d383f7429106ae3a1ccdfea7ab",
+   "thumb": "65a123285d09fa5695e6a71d.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/109.webp",
+   "path": "levels/lv/avatars/109.webp",
+   "bytes": 20112,
+   "width": 256,
+   "height": 256,
+   "sha256": "cdd06a8d01695e150c8244fc5389c02f86078e53812cd55762fecb68f078d677",
+   "thumb": "cdd06a8d01695e150c8244fc.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/110.webp",
+   "path": "levels/lv/avatars/110.webp",
+   "bytes": 17982,
+   "width": 256,
+   "height": 256,
+   "sha256": "05e2f525547e36a063f70ba2f142c88be5978f7c9559f515c11da96375c7ba93",
+   "thumb": "05e2f525547e36a063f70ba2.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/111.webp",
+   "path": "levels/lv/avatars/111.webp",
+   "bytes": 17344,
+   "width": 256,
+   "height": 256,
+   "sha256": "cf96a85bdb42a6e1e5bb2fb5c95452d51ff3ce78397d93709110a2576984c2ad",
+   "thumb": "cf96a85bdb42a6e1e5bb2fb5.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/112.webp",
+   "path": "levels/lv/avatars/112.webp",
+   "bytes": 21498,
+   "width": 256,
+   "height": 256,
+   "sha256": "3f6f8acd63376f09b8b7ea294149757e066d03b19bedd8a358c965bbe2c67988",
+   "thumb": "3f6f8acd63376f09b8b7ea29.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/113.webp",
+   "path": "levels/lv/avatars/113.webp",
+   "bytes": 18030,
+   "width": 256,
+   "height": 256,
+   "sha256": "e0bbb9b0378d4ec4e44492e1af2301da177229db08da5c25f61b5d9f8c090ee0",
+   "thumb": "e0bbb9b0378d4ec4e44492e1.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/114.webp",
+   "path": "levels/lv/avatars/114.webp",
+   "bytes": 18886,
+   "width": 256,
+   "height": 256,
+   "sha256": "af9000c64effaba7515a6ec96286b7839f06c61203743076db44569651ae3979",
+   "thumb": "af9000c64effaba7515a6ec9.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/115.webp",
+   "path": "levels/lv/avatars/115.webp",
+   "bytes": 17056,
+   "width": 256,
+   "height": 256,
+   "sha256": "410c8554c421cbf4bd68e7cbf461bf1fb32176fde82ea85b9019b4044495e0b1",
+   "thumb": "410c8554c421cbf4bd68e7cb.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/116.webp",
+   "path": "levels/lv/avatars/116.webp",
+   "bytes": 17810,
+   "width": 256,
+   "height": 256,
+   "sha256": "af30fea4f8ff26ee2004fe9b59abeee607ff120b2f344f3950325f5a632a78b6",
+   "thumb": "af30fea4f8ff26ee2004fe9b.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/117.webp",
+   "path": "levels/lv/avatars/117.webp",
+   "bytes": 19918,
+   "width": 256,
+   "height": 256,
+   "sha256": "1d64c541a8163b06856a2fd187099c87454fe223a6ddedff3a7a92fa890ee906",
+   "thumb": "1d64c541a8163b06856a2fd1.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/118.webp",
+   "path": "levels/lv/avatars/118.webp",
+   "bytes": 21384,
+   "width": 256,
+   "height": 256,
+   "sha256": "292d3383430f8aada038fd2ae5e99a11fe02a9a98d8112723b892d7cb2290805",
+   "thumb": "292d3383430f8aada038fd2a.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/119.webp",
+   "path": "levels/lv/avatars/119.webp",
+   "bytes": 19250,
+   "width": 256,
+   "height": 256,
+   "sha256": "7a03f37fb3f2ac1bb991eae42fa820a308f86da0dcb6862fd20b70c4d3bc54ae",
+   "thumb": "7a03f37fb3f2ac1bb991eae4.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/120.webp",
+   "path": "levels/lv/avatars/120.webp",
+   "bytes": 18594,
+   "width": 256,
+   "height": 256,
+   "sha256": "dee51644c1fa351d1275ecae97d593fde8b0869b1243790aae0e637db66916f3",
+   "thumb": "dee51644c1fa351d1275ecae.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/121.webp",
+   "path": "levels/lv/avatars/121.webp",
+   "bytes": 18178,
+   "width": 256,
+   "height": 256,
+   "sha256": "d21edb1375739ffe9a9ca815e9066174a22ec6a960c847e72fbb2824c6d2e29f",
+   "thumb": "d21edb1375739ffe9a9ca815.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/122.webp",
+   "path": "levels/lv/avatars/122.webp",
+   "bytes": 18568,
+   "width": 256,
+   "height": 256,
+   "sha256": "0d6fae07d586a5054d646765345da531780ddae678e4e6440a6e6fe3b3457b4a",
+   "thumb": "0d6fae07d586a5054d646765.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/123.webp",
+   "path": "levels/lv/avatars/123.webp",
+   "bytes": 17734,
+   "width": 256,
+   "height": 256,
+   "sha256": "375fd6b0411e5a4d70b83ddbacbde5e9f819a85123e98d89c33349af65f5126b",
+   "thumb": "375fd6b0411e5a4d70b83ddb.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/124.webp",
+   "path": "levels/lv/avatars/124.webp",
+   "bytes": 18108,
+   "width": 256,
+   "height": 256,
+   "sha256": "255a978616522705dda98f8c5a468db9919944a8b9a8abba780c9f9e09044157",
+   "thumb": "255a978616522705dda98f8c.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/125.webp",
+   "path": "levels/lv/avatars/125.webp",
+   "bytes": 17842,
+   "width": 256,
+   "height": 256,
+   "sha256": "bae5eb2661b243de1791334c7f6796cdcfdc2ccc8f1814e2208ef4871d1ff7c5",
+   "thumb": "bae5eb2661b243de1791334c.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/126.webp",
+   "path": "levels/lv/avatars/126.webp",
+   "bytes": 21952,
+   "width": 256,
+   "height": 256,
+   "sha256": "9f55e41016d38eb5ada7ac49589e01cd5368f26e2b220ab831cee89197722439",
+   "thumb": "9f55e41016d38eb5ada7ac49.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/127.webp",
+   "path": "levels/lv/avatars/127.webp",
+   "bytes": 17722,
+   "width": 256,
+   "height": 256,
+   "sha256": "603d63c9953f35a0a83ca46d25e3125a96761d1bf181d8133d2c318f29ec04c8",
+   "thumb": "603d63c9953f35a0a83ca46d.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/128.webp",
+   "path": "levels/lv/avatars/128.webp",
+   "bytes": 19784,
+   "width": 256,
+   "height": 256,
+   "sha256": "e45255de9a0d7d383542adc91f88a6e46d43346b7b0ef059252397b0e33a9488",
+   "thumb": "e45255de9a0d7d383542adc9.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/201.webp",
+   "path": "levels/lv/avatars/201.webp",
+   "bytes": 20102,
+   "width": 256,
+   "height": 256,
+   "sha256": "57abcd58c5d5cf5326095d6ad039e22a5de95e6fa60a4216b1e5eddb9c37bb8d",
+   "thumb": "57abcd58c5d5cf5326095d6a.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/202.webp",
+   "path": "levels/lv/avatars/202.webp",
+   "bytes": 18030,
+   "width": 256,
+   "height": 256,
+   "sha256": "712ef602025e7a52baa0bee9edfd600464c6b927bce06bd4bef7f8da399f3efa",
+   "thumb": "712ef602025e7a52baa0bee9.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/203.webp",
+   "path": "levels/lv/avatars/203.webp",
+   "bytes": 19710,
+   "width": 256,
+   "height": 256,
+   "sha256": "cfe126ad1d6aff81cfd301cde7d2085827019b6807430a42aa6794d2cad28aea",
+   "thumb": "cfe126ad1d6aff81cfd301cd.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/204.webp",
+   "path": "levels/lv/avatars/204.webp",
+   "bytes": 21760,
+   "width": 256,
+   "height": 256,
+   "sha256": "1f2bc553a9b0620f821d6c08edf63ae294114efb4ee9a117ef8b224fadfddeb9",
+   "thumb": "1f2bc553a9b0620f821d6c08.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/205.webp",
+   "path": "levels/lv/avatars/205.webp",
+   "bytes": 23328,
+   "width": 256,
+   "height": 256,
+   "sha256": "59bff72661475b8f0caff61efc947f6e5b6a76e7fe1c1fad4959166fc394edc2",
+   "thumb": "59bff72661475b8f0caff61e.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/206.webp",
+   "path": "levels/lv/avatars/206.webp",
+   "bytes": 18536,
+   "width": 256,
+   "height": 256,
+   "sha256": "495aa134557f32218a8b9d04c817e22f79747f245edb7736ee814f4f3ac70ad4",
+   "thumb": "495aa134557f32218a8b9d04.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/207.webp",
+   "path": "levels/lv/avatars/207.webp",
+   "bytes": 19470,
+   "width": 256,
+   "height": 256,
+   "sha256": "371fcfe51c05b5f5ea66251a179f430c406e02c1e82236574934f2db7b81612d",
+   "thumb": "371fcfe51c05b5f5ea66251a.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/208.webp",
+   "path": "levels/lv/avatars/208.webp",
+   "bytes": 22046,
+   "width": 256,
+   "height": 256,
+   "sha256": "0514d4906d113560162c3b170267a962fcd7d83b47640eb63aeb9cfe9127442e",
+   "thumb": "0514d4906d113560162c3b17.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/209.webp",
+   "path": "levels/lv/avatars/209.webp",
+   "bytes": 20512,
+   "width": 256,
+   "height": 256,
+   "sha256": "40759bee5db98278a87ad238ab8556c6e5e57c9339bd0ce54c951ed51df976f5",
+   "thumb": "40759bee5db98278a87ad238.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/210.webp",
+   "path": "levels/lv/avatars/210.webp",
+   "bytes": 19946,
+   "width": 256,
+   "height": 256,
+   "sha256": "31a7657629c35a815f3be93e5bfee7e30cc014e528d6d77621ce0e5b1fcc4930",
+   "thumb": "31a7657629c35a815f3be93e.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/211.webp",
+   "path": "levels/lv/avatars/211.webp",
+   "bytes": 19658,
+   "width": 256,
+   "height": 256,
+   "sha256": "c6651861ed25a72772975f686656d3d8618c70828acbb80b66b89ade51c5f382",
+   "thumb": "c6651861ed25a72772975f68.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/212.webp",
+   "path": "levels/lv/avatars/212.webp",
+   "bytes": 23104,
+   "width": 256,
+   "height": 256,
+   "sha256": "db7f4366bc96c8d603c812661750c98000310bda4e3e65258125d5600deed9a3",
+   "thumb": "db7f4366bc96c8d603c81266.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/213.webp",
+   "path": "levels/lv/avatars/213.webp",
+   "bytes": 24488,
+   "width": 256,
+   "height": 256,
+   "sha256": "ff881a56a66b6c47f454f40035a8d54b49a919111de8ee949db758044fb3d738",
+   "thumb": "ff881a56a66b6c47f454f400.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/214.webp",
+   "path": "levels/lv/avatars/214.webp",
+   "bytes": 19454,
+   "width": 256,
+   "height": 256,
+   "sha256": "3eb11208ec1e3c3655be50391a4e135e575cc0994955ed86f5744f7a1e3c0c6a",
+   "thumb": "3eb11208ec1e3c3655be5039.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/215.webp",
+   "path": "levels/lv/avatars/215.webp",
+   "bytes": 24240,
+   "width": 256,
+   "height": 256,
+   "sha256": "465ac69d893b648649f9fd8a6954eaf7a8c2498bcc06d923bda9c7df738d0455",
+   "thumb": "465ac69d893b648649f9fd8a.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/216.webp",
+   "path": "levels/lv/avatars/216.webp",
+   "bytes": 23254,
+   "width": 256,
+   "height": 256,
+   "sha256": "b42235e0c5133eb20c470d5b11e1d89b4bd28ae2c823919dadbf793d42fdd3dd",
+   "thumb": "b42235e0c5133eb20c470d5b.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/217.webp",
+   "path": "levels/lv/avatars/217.webp",
+   "bytes": 20152,
+   "width": 256,
+   "height": 256,
+   "sha256": "fe99b8f7ac439d19a98d3ed62555b8f136a43c91a67edfa6942950a0d879a202",
+   "thumb": "fe99b8f7ac439d19a98d3ed6.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/218.webp",
+   "path": "levels/lv/avatars/218.webp",
+   "bytes": 18364,
+   "width": 256,
+   "height": 256,
+   "sha256": "2c8171095fbf225b0af26c19234c14f0ec4d3ef448ae821924a3a4f06be02dd5",
+   "thumb": "2c8171095fbf225b0af26c19.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/219.webp",
+   "path": "levels/lv/avatars/219.webp",
+   "bytes": 18064,
+   "width": 256,
+   "height": 256,
+   "sha256": "eb9ebe59ed40d4aff41a40a7e0106137e2ad058b58f4f923a241417c28933c37",
+   "thumb": "eb9ebe59ed40d4aff41a40a7.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/220.webp",
+   "path": "levels/lv/avatars/220.webp",
+   "bytes": 21554,
+   "width": 256,
+   "height": 256,
+   "sha256": "a002dbb5c536718950de6472084010d60c5af4be22bb0c5e36bc8d5f10f8736e",
+   "thumb": "a002dbb5c536718950de6472.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/avatars/221.webp",
+   "path": "levels/lv/avatars/221.webp",
+   "bytes": 19318,
+   "width": 256,
+   "height": 256,
+   "sha256": "979e559a7bb7ee91bc654a94e2473a75418c462f31df628c3bc669493c943e7f",
+   "thumb": "979e559a7bb7ee91bc654a94.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/101.webp",
+   "path": "levels/lv/frames/101.webp",
+   "bytes": 39738,
+   "width": 400,
+   "height": 400,
+   "sha256": "734e408fb793ca0fc447d66f1c5a575e1a5325fdb953f49e4d0a85f803855dcc",
+   "thumb": "734e408fb793ca0fc447d66f.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/102.webp",
+   "path": "levels/lv/frames/102.webp",
+   "bytes": 37910,
+   "width": 400,
+   "height": 400,
+   "sha256": "a03e0d2a0197530c4bf48ec3e66812cc7ae038012bf8cbc97565dbfcd99cdc5c",
+   "thumb": "a03e0d2a0197530c4bf48ec3.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/103.webp",
+   "path": "levels/lv/frames/103.webp",
+   "bytes": 34516,
+   "width": 400,
+   "height": 400,
+   "sha256": "092ede062472edea5bd444ab14a4c8d1799d40cdb35bc3becc399411ad600b43",
+   "thumb": "092ede062472edea5bd444ab.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/104.webp",
+   "path": "levels/lv/frames/104.webp",
+   "bytes": 40956,
+   "width": 400,
+   "height": 400,
+   "sha256": "227fa235ac9f44ccbc5ccca4eeaec2f89cba503e07f150b2713fcbe28ad576ca",
+   "thumb": "227fa235ac9f44ccbc5ccca4.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/105.webp",
+   "path": "levels/lv/frames/105.webp",
+   "bytes": 38470,
+   "width": 400,
+   "height": 400,
+   "sha256": "2c03ffd77a4942a65827ed931234b6ae891ab2ace9a1535e397d67165e933513",
+   "thumb": "2c03ffd77a4942a65827ed93.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/106.webp",
+   "path": "levels/lv/frames/106.webp",
+   "bytes": 41864,
+   "width": 400,
+   "height": 400,
+   "sha256": "c5db651e249aa5a8bf890d045eb56fa44f997197a6eebe55db41d61c0ffb1971",
+   "thumb": "c5db651e249aa5a8bf890d04.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/107.webp",
+   "path": "levels/lv/frames/107.webp",
+   "bytes": 36316,
+   "width": 400,
+   "height": 400,
+   "sha256": "1a8a74f3f0e1cc3f52b2eaf5142f949c96aa55b15f944ff5b9084ca9bf24028b",
+   "thumb": "1a8a74f3f0e1cc3f52b2eaf5.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/108.webp",
+   "path": "levels/lv/frames/108.webp",
+   "bytes": 36454,
+   "width": 400,
+   "height": 400,
+   "sha256": "7ac7b3253f3a1972ddfef3627784f411dedd9674d520c485df5581641507335a",
+   "thumb": "7ac7b3253f3a1972ddfef362.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/109.webp",
+   "path": "levels/lv/frames/109.webp",
+   "bytes": 36330,
+   "width": 400,
+   "height": 400,
+   "sha256": "c0b6bb8a42d3f6d4b882204205427d7487700b13b818d143d561aadb32bb3542",
+   "thumb": "c0b6bb8a42d3f6d4b8822042.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/110.webp",
+   "path": "levels/lv/frames/110.webp",
+   "bytes": 42458,
+   "width": 400,
+   "height": 400,
+   "sha256": "6df7a303788d25f34418b77771169c6f47c27138d730e853322271afce91244b",
+   "thumb": "6df7a303788d25f34418b777.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/111.webp",
+   "path": "levels/lv/frames/111.webp",
+   "bytes": 35318,
+   "width": 400,
+   "height": 400,
+   "sha256": "326efc620d0d1ae100357adc84ddc0d590c8524a84991f3c851d4b62cc8577bb",
+   "thumb": "326efc620d0d1ae100357adc.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/112.webp",
+   "path": "levels/lv/frames/112.webp",
+   "bytes": 40020,
+   "width": 400,
+   "height": 400,
+   "sha256": "8ecc46a2c84072bc457c462fa9b5dfaae998c61b4c7f84b73c946051aa106263",
+   "thumb": "8ecc46a2c84072bc457c462f.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/113.webp",
+   "path": "levels/lv/frames/113.webp",
+   "bytes": 38008,
+   "width": 400,
+   "height": 400,
+   "sha256": "5f20c2c5f040d3ff61793255ca0b6013876fde46bce7524b32b1821a66ce36f3",
+   "thumb": "5f20c2c5f040d3ff61793255.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/114.webp",
+   "path": "levels/lv/frames/114.webp",
+   "bytes": 37466,
+   "width": 400,
+   "height": 400,
+   "sha256": "4d95e1da41c587504b886dbec3d7281eb7f0536f46234e6ef0038264916d8590",
+   "thumb": "4d95e1da41c587504b886dbe.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/115.webp",
+   "path": "levels/lv/frames/115.webp",
+   "bytes": 40632,
+   "width": 400,
+   "height": 400,
+   "sha256": "1c00c4f5f01218ffdba7fc48004530df0f1fb45c4b95a8223a029a4eb099bbd6",
+   "thumb": "1c00c4f5f01218ffdba7fc48.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/116.webp",
+   "path": "levels/lv/frames/116.webp",
+   "bytes": 37016,
+   "width": 400,
+   "height": 400,
+   "sha256": "7bd75c54a657f909b367a16b6ea77f22542dd1d446266fd173569132bb5915ec",
+   "thumb": "7bd75c54a657f909b367a16b.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/117.webp",
+   "path": "levels/lv/frames/117.webp",
+   "bytes": 34882,
+   "width": 400,
+   "height": 400,
+   "sha256": "e088ccf4b276771fdad98ad1cb92996d6ff39b683472bccf69e3e9e84e06a989",
+   "thumb": "e088ccf4b276771fdad98ad1.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/118.webp",
+   "path": "levels/lv/frames/118.webp",
+   "bytes": 31926,
+   "width": 400,
+   "height": 400,
+   "sha256": "801680ce7b5a85d859092a671151a25a7649a9f865231504552c393d04b3a1d5",
+   "thumb": "801680ce7b5a85d859092a67.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/119.webp",
+   "path": "levels/lv/frames/119.webp",
+   "bytes": 37608,
+   "width": 400,
+   "height": 400,
+   "sha256": "93af98f04b6c8ca2bbc5e2ed90a98e8110b8e98f9ad6b77c6cbdecaafd6643ea",
+   "thumb": "93af98f04b6c8ca2bbc5e2ed.webp"
+  },
+  {
+   "part": "levels",
+   "name": "lv/frames/120.webp",
+   "path": "levels/lv/frames/120.webp",
+   "bytes": 45552,
+   "width": 400,
+   "height": 400,
+   "sha256": "908e767e424db814f95cfb53bb39992734ad6299d2908beafe24d4c90a63ffd2",
+   "thumb": "908e767e424db814f95cfb53.webp"
+  },
+  {
+   "part": "profile",
+   "name": "achievements_atlas.webp",
+   "path": "profile/achievements_atlas.webp",
+   "bytes": 496488,
+   "width": 1920,
+   "height": 1536,
+   "sha256": "2f7e5e533d7edb6205d6b11c37d56436facce03c2fedf7930b4944f87a8d1380",
+   "thumb": "2f7e5e533d7edb6205d6b11c.webp"
+  },
+  {
+   "part": "profile",
+   "name": "edit_profile_atlas.webp",
+   "path": "profile/edit_profile_atlas.webp",
+   "bytes": 41898,
+   "width": 640,
+   "height": 298,
+   "sha256": "d6475eeef02003f07e1b9c0b6f170bcf1cd2d7a469c5cf674373cbcd0069cff3",
+   "thumb": "d6475eeef02003f07e1b9c0b.webp"
+  },
+  {
+   "part": "profile",
+   "name": "player_card_bg.webp",
+   "path": "profile/player_card_bg.webp",
+   "bytes": 110828,
+   "width": 762,
+   "height": 1486,
+   "sha256": "c46bb36820815406fb35aa98da1d21509502e499a3d321b9f42b396d55aefac2",
+   "thumb": "c46bb36820815406fb35aa98.webp"
+  },
+  {
+   "part": "profile",
+   "name": "profile_kit_atlas.webp",
+   "path": "profile/profile_kit_atlas.webp",
+   "bytes": 192386,
+   "width": 1300,
+   "height": 1254,
+   "sha256": "8543d8970d234540b3e9fdd0e068ada5089206569247c928bc9a8844feec2fe2",
+   "thumb": "8543d8970d234540b3e9fdd0.webp"
+  },
+  {
+   "part": "ranking",
+   "name": "league_atlas.webp",
+   "path": "ranking/league_atlas.webp",
+   "bytes": 289546,
+   "width": 1100,
+   "height": 1169,
+   "sha256": "a0e7817e66d002da980781a4381dfe9102d5eb395d004c979e474038bf24a08c",
+   "thumb": "a0e7817e66d002da980781a4.webp"
+  },
+  {
+   "part": "ranking",
+   "name": "rank_podium.webp",
+   "path": "ranking/rank_podium.webp",
+   "bytes": 276600,
+   "width": 2107,
+   "height": 1069,
+   "sha256": "29df853368630c856979782e1d7b2ce0ce1dc77a9ee078096d517db794b706a3",
+   "thumb": "29df853368630c856979782e.webp"
+  },
+  {
+   "part": "ranking",
+   "name": "weekly_card_bronze.webp",
+   "path": "ranking/weekly_card_bronze.webp",
+   "bytes": 195564,
+   "width": 910,
+   "height": 1960,
+   "sha256": "a45b72578e92111728059aae9633a3d2dd7982db7bef2bcc38eb42e419441160",
+   "thumb": "a45b72578e92111728059aae.webp"
+  },
+  {
+   "part": "ranking",
+   "name": "weekly_card_gold.webp",
+   "path": "ranking/weekly_card_gold.webp",
+   "bytes": 215598,
+   "width": 912,
+   "height": 1978,
+   "sha256": "b5b9c684f5479feabac533630055ec0355e67e304ec4d8d907a8c273184aa04f",
+   "thumb": "b5b9c684f5479feabac53363.webp"
+  },
+  {
+   "part": "ranking",
+   "name": "weekly_card_silver.webp",
+   "path": "ranking/weekly_card_silver.webp",
+   "bytes": 195262,
+   "width": 910,
+   "height": 1978,
+   "sha256": "72410351918c3eef24f35a183b191b1731ff5f15ecc0e21d42fa3134e2917c6f",
+   "thumb": "72410351918c3eef24f35a18.webp"
+  },
+  {
+   "part": "ranking",
+   "name": "weekly_recap_card.webp",
+   "path": "ranking/weekly_recap_card.webp",
+   "bytes": 92536,
+   "width": 917,
+   "height": 1484,
+   "sha256": "bbc33c77086a973579ddb5912e07ee6bc4c6d7d8f0aef5ae551c76aaff9f0de3",
+   "thumb": "bbc33c77086a973579ddb591.webp"
+  },
+  {
+   "part": "elite",
+   "name": "elitemat.webp",
+   "path": "elite/elitemat.webp",
+   "bytes": 115088,
+   "width": 883,
+   "height": 570,
+   "sha256": "945c1af2fefc042917ebfaffd3140a96c09392fa2e7f5bde29271c207677bd61",
+   "thumb": "945c1af2fefc042917ebfaff.webp"
+  },
+  {
+   "part": "elite",
+   "name": "elitematche.webp",
+   "path": "elite/elitematche.webp",
+   "bytes": 152292,
+   "width": 1080,
+   "height": 1920,
+   "sha256": "61e0aebc492044261e8a69e346bf2cbd8df7c694b14f43eb3ebaf6dad9224793",
+   "thumb": "61e0aebc492044261e8a69e3.webp"
+  },
+  {
+   "part": "rewards",
+   "name": "chest_atlas.webp",
+   "path": "rewards/chest_atlas.webp",
+   "bytes": 233804,
+   "width": 1152,
+   "height": 1126,
+   "sha256": "51841854377b9123742e14fa16ad894de5b47515aa5aa6ab7ea77a887c1424f2",
+   "thumb": "51841854377b9123742e14fa.webp"
+  },
+  {
+   "part": "rewards",
+   "name": "rewards_atlas.webp",
+   "path": "rewards/rewards_atlas.webp",
+   "bytes": 405210,
+   "width": 1758,
+   "height": 1142,
+   "sha256": "6ab954c32b2548460839d266711242adef7f93735609ca65eb7b44dbbce54b96",
+   "thumb": "6ab954c32b2548460839d266.webp"
+  },
+  {
+   "part": "rewards",
+   "name": "rewards_bg.webp",
+   "path": "rewards/rewards_bg.webp",
+   "bytes": 184600,
+   "width": 1080,
+   "height": 1920,
+   "sha256": "ec36fa159a6b1ddbf9ccfe5955fd0728d7996829cf9405c4b57f2ec70b3cbad3",
+   "thumb": "ec36fa159a6b1ddbf9ccfe59.webp"
+  },
+  {
+   "part": "weekly-rewards",
+   "name": "daily_chest.webp",
+   "path": "weekly-rewards/daily_chest.webp",
+   "bytes": 78312,
+   "width": 670,
+   "height": 538,
+   "sha256": "c63918035136550ae622d918bfcc149c66d1e5463289d0c4f9c6438210c6015d",
+   "thumb": "c63918035136550ae622d918.webp"
+  },
+  {
+   "part": "weekly-rewards",
+   "name": "daily_coins_big.webp",
+   "path": "weekly-rewards/daily_coins_big.webp",
+   "bytes": 32602,
+   "width": 386,
+   "height": 232,
+   "sha256": "e0238b673ec7ace7d6953554bf04449fd35f1c4c2c863003a77f1e152f0c9b09",
+   "thumb": "e0238b673ec7ace7d6953554.webp"
+  },
+  {
+   "part": "weekly-rewards",
+   "name": "daily_coins_small.webp",
+   "path": "weekly-rewards/daily_coins_small.webp",
+   "bytes": 15024,
+   "width": 236,
+   "height": 200,
+   "sha256": "61880ed910a3da8ee7a06b3fa7dd7b2fbdd21772ed6539485ade94ccf517a3e0",
+   "thumb": "61880ed910a3da8ee7a06b3f.webp"
+  },
+  {
+   "part": "weekly-rewards",
+   "name": "daily_gem_big.webp",
+   "path": "weekly-rewards/daily_gem_big.webp",
+   "bytes": 19888,
+   "width": 258,
+   "height": 208,
+   "sha256": "862aaac36ba4e9b95ba8b3b57084abcda9770b719dc42de8e2b6be42e21b3868",
+   "thumb": "862aaac36ba4e9b95ba8b3b5.webp"
+  },
+  {
+   "part": "weekly-rewards",
+   "name": "daily_gem_tile.webp",
+   "path": "weekly-rewards/daily_gem_tile.webp",
+   "bytes": 19006,
+   "width": 202,
+   "height": 174,
+   "sha256": "db87e29c65e244dcce6ddc764655e3e68b705725f114d8fe4e32098f334c20c0",
+   "thumb": "db87e29c65e244dcce6ddc76.webp"
+  },
+  {
+   "part": "weekly-rewards",
+   "name": "daily_gems_small.webp",
+   "path": "weekly-rewards/daily_gems_small.webp",
+   "bytes": 15338,
+   "width": 218,
+   "height": 166,
+   "sha256": "55452005bf421776b2d07a601a5825ea8a46ab8dbf4debccf73f1ff35360b4ae",
+   "thumb": "55452005bf421776b2d07a60.webp"
+  },
+  {
+   "part": "weekly-rewards",
+   "name": "daily_gift_button.webp",
+   "path": "weekly-rewards/daily_gift_button.webp",
+   "bytes": 11614,
+   "width": 158,
+   "height": 174,
+   "sha256": "f345b892404ee055a0c654080fd73e1237f54a00d14596f5a6a65bcb654ec43d",
+   "thumb": "f345b892404ee055a0c65408.webp"
+  },
+  {
+   "part": "weekly-rewards",
+   "name": "daily_header.webp",
+   "path": "weekly-rewards/daily_header.webp",
+   "bytes": 44962,
+   "width": 376,
+   "height": 296,
+   "sha256": "b897b3d5cfdfe168e1a2fd6ff74d47968dfca65111af7ffb9ecad3595b10815a",
+   "thumb": "b897b3d5cfdfe168e1a2fd6f.webp"
+  },
+  {
+   "part": "weekly-rewards",
+   "name": "daily_icon_ads.webp",
+   "path": "weekly-rewards/daily_icon_ads.webp",
+   "bytes": 5444,
+   "width": 124,
+   "height": 96,
+   "sha256": "fa473ca82f07d6b11b702b2bcd115237f68e1d248d1d556b8c8bdfe18d873585",
+   "thumb": "fa473ca82f07d6b11b702b2b.webp"
+  },
+  {
+   "part": "weekly-rewards",
+   "name": "daily_icon_week.webp",
+   "path": "weekly-rewards/daily_icon_week.webp",
+   "bytes": 9038,
+   "width": 112,
+   "height": 118,
+   "sha256": "e5ce713a84414dc40ee7936270fe0372033d7a7530469bef918e2dfae8bfcce3",
+   "thumb": "e5ce713a84414dc40ee79362.webp"
+  },
+  {
+   "part": "weekly-rewards",
+   "name": "daily_lock.webp",
+   "path": "weekly-rewards/daily_lock.webp",
+   "bytes": 4414,
+   "width": 80,
+   "height": 78,
+   "sha256": "6189808a3f48ada27c1be54d2cded631c18b42bdff89d909441b5a2a769c4244",
+   "thumb": "6189808a3f48ada27c1be54d.webp"
+  },
+  {
+   "part": "season",
+   "name": "season2_atlas.webp",
+   "path": "season/season2_atlas.webp",
+   "bytes": 58064,
+   "width": 1963,
+   "height": 236,
+   "sha256": "8e166ddc365b58a29f832eb14f6c417cec2b0ccb8d2456feef2196810c7638bd",
+   "thumb": "8e166ddc365b58a29f832eb1.webp"
+  },
+  {
+   "part": "season",
+   "name": "season_grand_banner.webp",
+   "path": "season/season_grand_banner.webp",
+   "bytes": 68498,
+   "width": 1212,
+   "height": 261,
+   "sha256": "a01ce0a925e409f9123d9ea2706d6b9754d4a7e4bb601386a4e8fda56f13052c",
+   "thumb": "a01ce0a925e409f9123d9ea2.webp"
+  },
+  {
+   "part": "season",
+   "name": "season_grand_dialog.webp",
+   "path": "season/season_grand_dialog.webp",
+   "bytes": 234964,
+   "width": 1072,
+   "height": 1935,
+   "sha256": "a703ec2879fc0991fe68d6cda01f8757c47b690f040637c15ee2581e38355e57",
+   "thumb": "a703ec2879fc0991fe68d6cd.webp"
+  },
+  {
+   "part": "season",
+   "name": "season_level.webp",
+   "path": "season/season_level.webp",
+   "bytes": 76068,
+   "width": 1235,
+   "height": 269,
+   "sha256": "9b6802e70ebcdcd33a0bc9947155d56a04ab59d088a79af8fb8b8e13ed94826d",
+   "thumb": "9b6802e70ebcdcd33a0bc994.webp"
+  },
+  {
+   "part": "season",
+   "name": "season_missions_button.webp",
+   "path": "season/season_missions_button.webp",
+   "bytes": 37466,
+   "width": 1050,
+   "height": 181,
+   "sha256": "f9e69f2c94dd5546d78316bc1ef083cce3c9c03788857da221409a6d78ed5a75",
+   "thumb": "f9e69f2c94dd5546d78316bc.webp"
+  },
+  {
+   "part": "season",
+   "name": "season_rewards_panel.webp",
+   "path": "season/season_rewards_panel.webp",
+   "bytes": 148254,
+   "width": 1212,
+   "height": 1145,
+   "sha256": "5c6418fdcd7e874d26465d3e8e0c93e2b36b71b4d93185b2b250240c78a9caae",
+   "thumb": "5c6418fdcd7e874d26465d3e.webp"
+  },
+  {
+   "part": "season",
+   "name": "season_timer.webp",
+   "path": "season/season_timer.webp",
+   "bytes": 68186,
+   "width": 919,
+   "height": 263,
+   "sha256": "26f5969e4c895f053fc075ed8aaa57fd35d9f660caf3dd35990fc6a0806a95de",
+   "thumb": "26f5969e4c895f053fc075ed.webp"
+  },
+  {
+   "part": "cafe",
+   "name": "cafe_bg.webp",
+   "path": "cafe/cafe_bg.webp",
+   "bytes": 43494,
+   "width": 1080,
+   "height": 777,
+   "sha256": "3b706fa07f8a674d0f06b8059afaa45e83da22f4da195ef2dc376606b367d688",
+   "thumb": "3b706fa07f8a674d0f06b805.webp"
+  },
+  {
+   "part": "cafe",
+   "name": "cafe_icon.webp",
+   "path": "cafe/cafe_icon.webp",
+   "bytes": 23734,
+   "width": 210,
+   "height": 204,
+   "sha256": "a89204dce7ab410ba41083ba097095c0a046cc0c0a39893f08aea676d153d5a4",
+   "thumb": "a89204dce7ab410ba41083ba.webp"
+  },
+  {
+   "part": "cafe",
+   "name": "cafe_table.webp",
+   "path": "cafe/cafe_table.webp",
+   "bytes": 102642,
+   "width": 1053,
+   "height": 493,
+   "sha256": "b34dd70fb9ef4941d8e2f61f2631e3ebed793c9f0df3e6767665e4864cd03592",
+   "thumb": "b34dd70fb9ef4941d8e2f61f.webp"
+  },
+  {
+   "part": "cafe",
+   "name": "cafe_title.webp",
+   "path": "cafe/cafe_title.webp",
+   "bytes": 22928,
+   "width": 708,
+   "height": 186,
+   "sha256": "69d1e48a3ea98de3f931895f0f1c47030cee085f3c34d3fc2aabae4381ab2fe3",
+   "thumb": "69d1e48a3ea98de3f931895f.webp"
+  },
+  {
+   "part": "sleight",
+   "name": "sleight_bg.webp",
+   "path": "sleight/sleight_bg.webp",
+   "bytes": 170162,
+   "width": 853,
+   "height": 1844,
+   "sha256": "0a11a3667afe5213f4ae97e151ec27cf9bce2720159d3944a4111485cd9ed7c8",
+   "thumb": "0a11a3667afe5213f4ae97e1.webp"
+  },
+  {
+   "part": "sleight",
+   "name": "sleight_icon.webp",
+   "path": "sleight/sleight_icon.webp",
+   "bytes": 30556,
+   "width": 256,
+   "height": 241,
+   "sha256": "c71bbc1cb9376a01fbb476a5e141e5bebdff4fc3ad9bcbf1e9178f28a1245d8b",
+   "thumb": "c71bbc1cb9376a01fbb476a5.webp"
+  },
+  {
+   "part": "sleight",
+   "name": "sleight_idle.webp",
+   "path": "sleight/sleight_idle.webp",
+   "bytes": 650290,
+   "width": 384,
+   "height": 312,
+   "sha256": "5c4addd4c410695b64bfd11aec65bd57e09b0d8b40c2d29c79447926091a0722",
+   "thumb": "5c4addd4c410695b64bfd11a.webp"
+  },
+  {
+   "part": "sleight",
+   "name": "sleight_shuffle.webp",
+   "path": "sleight/sleight_shuffle.webp",
+   "bytes": 306210,
+   "width": 384,
+   "height": 312,
+   "sha256": "05566e62bb02907351ba7ba2e3179b568925afc921ab661fbb8f461af888b811",
+   "thumb": "05566e62bb02907351ba7ba2.webp"
+  },
+  {
+   "part": "sleight",
+   "name": "sleight_table.webp",
+   "path": "sleight/sleight_table.webp",
+   "bytes": 113790,
+   "width": 853,
+   "height": 965,
+   "sha256": "7bae4ab5a65e444241704c218dc8710c875d0b5950ed5eaf65f42de606ce90f3",
+   "thumb": "7bae4ab5a65e444241704c21.webp"
+  },
+  {
+   "part": "notifications",
+   "name": "notif_app.webp",
+   "path": "notifications/notif_app.webp",
+   "bytes": 12260,
+   "width": 192,
+   "height": 192,
+   "sha256": "7c88d3a324ee906f5b5365f5532c17a3d0a0b3db8a468ed95d1e4c0365e0b19a",
+   "thumb": "7c88d3a324ee906f5b5365f5.webp"
+  },
+  {
+   "part": "notifications",
+   "name": "notif_cafe.webp",
+   "path": "notifications/notif_cafe.webp",
+   "bytes": 14036,
+   "width": 192,
+   "height": 192,
+   "sha256": "3d53ed9bbfe1314c093bc907b6a218ae0f175c621474cf4ba04e38dceb1a6d9a",
+   "thumb": "3d53ed9bbfe1314c093bc907.webp"
+  },
+  {
+   "part": "notifications",
+   "name": "notif_challenge.webp",
+   "path": "notifications/notif_challenge.webp",
+   "bytes": 9088,
+   "width": 192,
+   "height": 192,
+   "sha256": "a5a70cf688601f2f9edc2239d1849a99681469ef6dbfc329a316a34f33e9f875",
+   "thumb": "a5a70cf688601f2f9edc2239.webp"
+  },
+  {
+   "part": "notifications",
+   "name": "notif_elite.webp",
+   "path": "notifications/notif_elite.webp",
+   "bytes": 13834,
+   "width": 192,
+   "height": 192,
+   "sha256": "fcc9e36b2a12520bf45fc7e017624c337f6a8ec6e6588e22cf0fb5123d28abe3",
+   "thumb": "fcc9e36b2a12520bf45fc7e0.webp"
+  },
+  {
+   "part": "notifications",
+   "name": "notif_friend_request.webp",
+   "path": "notifications/notif_friend_request.webp",
+   "bytes": 7926,
+   "width": 192,
+   "height": 192,
+   "sha256": "ea8796df165681d0e80abf91469a3a1906186e757e490915d7f875c0aa2cc136",
+   "thumb": "ea8796df165681d0e80abf91.webp"
+  },
+  {
+   "part": "notifications",
+   "name": "notif_rank.webp",
+   "path": "notifications/notif_rank.webp",
+   "bytes": 10808,
+   "width": 192,
+   "height": 192,
+   "sha256": "3fe249b89cfff70330d98c740d836a3ada8860779a9f1c0b59e472420bc67bed",
+   "thumb": "3fe249b89cfff70330d98c74.webp"
+  },
+  {
+   "part": "notifications",
+   "name": "notif_season.webp",
+   "path": "notifications/notif_season.webp",
+   "bytes": 15146,
+   "width": 192,
+   "height": 192,
+   "sha256": "3373572eda22db5a23f3fb72060862d28bce7fa7c139786f12316629061e3b59",
+   "thumb": "3373572eda22db5a23f3fb72.webp"
+  },
+  {
+   "part": "notifications",
+   "name": "notif_store.webp",
+   "path": "notifications/notif_store.webp",
+   "bytes": 11100,
+   "width": 192,
+   "height": 192,
+   "sha256": "769bb38eff82a1ac6470adfae8bb788e33edf02412382e17d1913252fd1a429d",
+   "thumb": "769bb38eff82a1ac6470adfa.webp"
+  },
+  {
+   "part": "notifications",
+   "name": "nudge_knock.webp",
+   "path": "notifications/nudge_knock.webp",
+   "bytes": 70378,
+   "width": 128,
+   "height": 128,
+   "sha256": "b7cc95c25c421d6bc227675916384d674dbb95d4398ae696d24388bee292af79",
+   "thumb": "b7cc95c25c421d6bc2276759.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_1.webp",
+   "path": "gifts/gift_1.webp",
+   "bytes": 62530,
+   "width": 128,
+   "height": 128,
+   "sha256": "945e282bd3a547b75dfede0c2c48dd29c14351ca5a628e56281b25a4dbebe9f1",
+   "thumb": "945e282bd3a547b75dfede0c.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_2.webp",
+   "path": "gifts/gift_2.webp",
+   "bytes": 48060,
+   "width": 128,
+   "height": 128,
+   "sha256": "a20c48cef2956c74d368ceca9e8712faef4ed1465608e67b720da5ac4ee1b430",
+   "thumb": "a20c48cef2956c74d368ceca.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_3.webp",
+   "path": "gifts/gift_3.webp",
+   "bytes": 88926,
+   "width": 128,
+   "height": 128,
+   "sha256": "7741cfce94be61342a4c86e953c937116f7f3f056d53919ed3fe6589c748e57f",
+   "thumb": "7741cfce94be61342a4c86e9.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_4.webp",
+   "path": "gifts/gift_4.webp",
+   "bytes": 70450,
+   "width": 128,
+   "height": 128,
+   "sha256": "7a36b4334ceff5b21dc6fddeb1931757d747dc8f37cbaff448c93417fe4b5c8f",
+   "thumb": "7a36b4334ceff5b21dc6fdde.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_5.webp",
+   "path": "gifts/gift_5.webp",
+   "bytes": 52568,
+   "width": 128,
+   "height": 128,
+   "sha256": "4288b9899f6131743a3bd909037a4920fdc2596df35ce0e2e9d3755f8c8f20a2",
+   "thumb": "4288b9899f6131743a3bd909.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_6.webp",
+   "path": "gifts/gift_6.webp",
+   "bytes": 67058,
+   "width": 128,
+   "height": 128,
+   "sha256": "951c3a712b5fb5983c6d19071caed24bd2bc8c6624b2f985522b6994efe35c28",
+   "thumb": "951c3a712b5fb5983c6d1907.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_7.webp",
+   "path": "gifts/gift_7.webp",
+   "bytes": 59932,
+   "width": 128,
+   "height": 128,
+   "sha256": "ee85f3f490f5130186bc3af47164adf2ae1c944f3b9f044b5449088e5e51495f",
+   "thumb": "ee85f3f490f5130186bc3af4.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_8.webp",
+   "path": "gifts/gift_8.webp",
+   "bytes": 80542,
+   "width": 128,
+   "height": 128,
+   "sha256": "d9c1621f517fb9926495d7d230b5e4ede084e29b695a2d5f559b778a48de5e54",
+   "thumb": "d9c1621f517fb9926495d7d2.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_9.webp",
+   "path": "gifts/gift_9.webp",
+   "bytes": 59964,
+   "width": 128,
+   "height": 128,
+   "sha256": "fddd0e612ea9558a5e3ede9ba9c458641a3f8b98a243c59cfb4c3cf85867b13d",
+   "thumb": "fddd0e612ea9558a5e3ede9b.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_10.webp",
+   "path": "gifts/gift_10.webp",
+   "bytes": 72492,
+   "width": 128,
+   "height": 128,
+   "sha256": "c514f028a7803be4c38db9976ee525809ce7e3635f8a736fbef9be390693df39",
+   "thumb": "c514f028a7803be4c38db997.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_11.webp",
+   "path": "gifts/gift_11.webp",
+   "bytes": 51526,
+   "width": 128,
+   "height": 128,
+   "sha256": "a11795950ed5b0af0e26d307f842a6d25392377994e87d6f6b5bbe90ef5d8ce9",
+   "thumb": "a11795950ed5b0af0e26d307.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_12.webp",
+   "path": "gifts/gift_12.webp",
+   "bytes": 91086,
+   "width": 128,
+   "height": 128,
+   "sha256": "f84fa29b58444fe5eeb627fb695e569ce535d1048b3361a7128ebec86bb01716",
+   "thumb": "f84fa29b58444fe5eeb627fb.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_13.webp",
+   "path": "gifts/gift_13.webp",
+   "bytes": 69626,
+   "width": 128,
+   "height": 128,
+   "sha256": "252064ce56fb6b3ad3c71e2809228abefb244c6b74788b96191b077ecd46df3c",
+   "thumb": "252064ce56fb6b3ad3c71e28.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_14.webp",
+   "path": "gifts/gift_14.webp",
+   "bytes": 61752,
+   "width": 128,
+   "height": 128,
+   "sha256": "798e396a7a823f749432f76073ace3d0f32e2056c3316f1dee81c6234d6545f3",
+   "thumb": "798e396a7a823f749432f760.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_15.webp",
+   "path": "gifts/gift_15.webp",
+   "bytes": 79916,
+   "width": 128,
+   "height": 128,
+   "sha256": "47d772d48f69e5e77dca0f55f13044360329d69e4ada3c8c66ffc3aea98d0144",
+   "thumb": "47d772d48f69e5e77dca0f55.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_16.webp",
+   "path": "gifts/gift_16.webp",
+   "bytes": 38996,
+   "width": 128,
+   "height": 128,
+   "sha256": "8732fc94c048eb2dbd3fce092fd1c0b584a5fa0d99b2cc83478cb6b9a21e56f2",
+   "thumb": "8732fc94c048eb2dbd3fce09.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_17.webp",
+   "path": "gifts/gift_17.webp",
+   "bytes": 55266,
+   "width": 128,
+   "height": 128,
+   "sha256": "29765e7a3d606ebc1564c6425080f0dbf84fd10d9d0795f89a6cc683cce5fe37",
+   "thumb": "29765e7a3d606ebc1564c642.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_18.webp",
+   "path": "gifts/gift_18.webp",
+   "bytes": 27484,
+   "width": 128,
+   "height": 128,
+   "sha256": "878a809a9b2ea505f8fdc56d621a9a43ab7f7bf18cf7ae2a9305a7073be6f7d5",
+   "thumb": "878a809a9b2ea505f8fdc56d.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_19.webp",
+   "path": "gifts/gift_19.webp",
+   "bytes": 59668,
+   "width": 128,
+   "height": 128,
+   "sha256": "ef1b960aa59f174a52e95ac0b8d4822b1f41e27c4d6b6c7cfa2c1a9dd8245b7b",
+   "thumb": "ef1b960aa59f174a52e95ac0.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_20.webp",
+   "path": "gifts/gift_20.webp",
+   "bytes": 58766,
+   "width": 128,
+   "height": 128,
+   "sha256": "4a44cfbee1d91d7c741b18976c6c38e148a02c9e813d226794b8c232dd008ca4",
+   "thumb": "4a44cfbee1d91d7c741b1897.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_21.webp",
+   "path": "gifts/gift_21.webp",
+   "bytes": 47596,
+   "width": 128,
+   "height": 128,
+   "sha256": "6bf2efe07597b08f6c782aa0494c4156d530d49b13da5ed39a719128cf2f0e48",
+   "thumb": "6bf2efe07597b08f6c782aa0.webp"
+  },
+  {
+   "part": "gifts",
+   "name": "gift_22.webp",
+   "path": "gifts/gift_22.webp",
+   "bytes": 68142,
+   "width": 128,
+   "height": 128,
+   "sha256": "4d2a528106e1ff76b74f3853c149a14a334880457908087d50b6298dc3052c40",
+   "thumb": "4d2a528106e1ff76b74f3853.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/angry_emoji_128.webp",
+   "path": "stickers/stickers/angry_emoji_128.webp",
+   "bytes": 68868,
+   "width": 128,
+   "height": 128,
+   "sha256": "26e70748ad285b45845ac0b9d3d69b773a6f3f7c8ffb7ef19b563896510f3687",
+   "thumb": "26e70748ad285b45845ac0b9.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/boss_emoji_128.webp",
+   "path": "stickers/stickers/boss_emoji_128.webp",
+   "bytes": 66536,
+   "width": 128,
+   "height": 128,
+   "sha256": "fa6c819644bb5f2cad6c76d59aff96a80c26d5b20bf1bedf728e0624d870e1fb",
+   "thumb": "fa6c819644bb5f2cad6c76d5.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/broke_emoji_128.webp",
+   "path": "stickers/stickers/broke_emoji_128.webp",
+   "bytes": 66230,
+   "width": 128,
+   "height": 128,
+   "sha256": "785dedc447cc787f8754a39d6243cb5ce46da7d1d4a3c91a288d49d5fcec4b8f",
+   "thumb": "785dedc447cc787f8754a39d.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/clapping_emoji_128.webp",
+   "path": "stickers/stickers/clapping_emoji_128.webp",
+   "bytes": 65010,
+   "width": 128,
+   "height": 128,
+   "sha256": "d04ecb31ef7bda91413a2902010d8ca73855d7aabfc1c997e5c6c8e4b63b5778",
+   "thumb": "d04ecb31ef7bda91413a2902.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/club_emoji_128.webp",
+   "path": "stickers/stickers/club_emoji_128.webp",
+   "bytes": 27484,
+   "width": 128,
+   "height": 128,
+   "sha256": "878a809a9b2ea505f8fdc56d621a9a43ab7f7bf18cf7ae2a9305a7073be6f7d5",
+   "thumb": "878a809a9b2ea505f8fdc56d.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/cool_emoji_128.webp",
+   "path": "stickers/stickers/cool_emoji_128.webp",
+   "bytes": 77180,
+   "width": 128,
+   "height": 128,
+   "sha256": "7c9ed1c49145b091bd6b5a1438b81889eec04bbfed6514fcbe99f00842657676",
+   "thumb": "7c9ed1c49145b091bd6b5a14.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/counting_emoji_128.webp",
+   "path": "stickers/stickers/counting_emoji_128.webp",
+   "bytes": 69688,
+   "width": 128,
+   "height": 128,
+   "sha256": "d78a0c11408f65e4ad7b55a0d2a5c64dbd705411c583b22353db6616f89b76fb",
+   "thumb": "d78a0c11408f65e4ad7b55a0.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/crying_emoji_128.webp",
+   "path": "stickers/stickers/crying_emoji_128.webp",
+   "bytes": 66592,
+   "width": 128,
+   "height": 128,
+   "sha256": "095b9c6f2fe9687ba6ac576cd990c843414b836314f3677e7df6fc70af03115d",
+   "thumb": "095b9c6f2fe9687ba6ac576c.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/dealer_emoji_128.webp",
+   "path": "stickers/stickers/dealer_emoji_128.webp",
+   "bytes": 59092,
+   "width": 128,
+   "height": 128,
+   "sha256": "ac297c7c6edb652ccc5e1abdab746d6792d6657bf585a9020eed037b7adc19d7",
+   "thumb": "ac297c7c6edb652ccc5e1abd.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/detective_emoji_128.webp",
+   "path": "stickers/stickers/detective_emoji_128.webp",
+   "bytes": 70884,
+   "width": 128,
+   "height": 128,
+   "sha256": "b5cb2cd33ce6f609912c34a9fe60d4a30ab1f51ef209afa16ba34a67e67f8b2e",
+   "thumb": "b5cb2cd33ce6f609912c34a9.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/eggplant_emoji_128.webp",
+   "path": "stickers/stickers/eggplant_emoji_128.webp",
+   "bytes": 52780,
+   "width": 128,
+   "height": 128,
+   "sha256": "790088e2d57c972569e4c743984fa06b8caf6d047de10afd7408e2db793ae1e3",
+   "thumb": "790088e2d57c972569e4c743.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/emptycup_emoji_128.webp",
+   "path": "stickers/stickers/emptycup_emoji_128.webp",
+   "bytes": 65440,
+   "width": 128,
+   "height": 128,
+   "sha256": "be10d2710e4628474121e5d17552bf2b2688ba6549b18aa548b881366f8459dc",
+   "thumb": "be10d2710e4628474121e5d1.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/facepalm_emoji_128.webp",
+   "path": "stickers/stickers/facepalm_emoji_128.webp",
+   "bytes": 58552,
+   "width": 128,
+   "height": 128,
+   "sha256": "7752863a8c556aa10fc696ade44dc0ffcf2540190364814ce9593170543bf3fc",
+   "thumb": "7752863a8c556aa10fc696ad.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/fistbump_emoji_128.webp",
+   "path": "stickers/stickers/fistbump_emoji_128.webp",
+   "bytes": 40938,
+   "width": 128,
+   "height": 128,
+   "sha256": "0612d1ef11686b62d43dadea47c48123f73f97403775239b95a2c9d4ad58cacd",
+   "thumb": "0612d1ef11686b62d43dadea.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/gift_emoji_128.webp",
+   "path": "stickers/stickers/gift_emoji_128.webp",
+   "bytes": 62572,
+   "width": 128,
+   "height": 128,
+   "sha256": "645186b9f1271c3c66076c7633d966ec50c49435cef0f7b30914f3f918ac5679",
+   "thumb": "645186b9f1271c3c66076c76.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/goat_emoji_128.webp",
+   "path": "stickers/stickers/goat_emoji_128.webp",
+   "bytes": 59668,
+   "width": 128,
+   "height": 128,
+   "sha256": "ef1b960aa59f174a52e95ac0b8d4822b1f41e27c4d6b6c7cfa2c1a9dd8245b7b",
+   "thumb": "ef1b960aa59f174a52e95ac0.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/hello_emoji_128.webp",
+   "path": "stickers/stickers/hello_emoji_128.webp",
+   "bytes": 67910,
+   "width": 128,
+   "height": 128,
+   "sha256": "7db3179bbaca1b3a7b66ec96a1921b90cc73422039454ef68cae87c17591be88",
+   "thumb": "7db3179bbaca1b3a7b66ec96.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/laughing_emoji_128.webp",
+   "path": "stickers/stickers/laughing_emoji_128.webp",
+   "bytes": 75766,
+   "width": 128,
+   "height": 128,
+   "sha256": "1e7e377e73ba4153a546cc0c5372832d4a894382cf6ef2cf2fa6b93e4507cdbd",
+   "thumb": "1e7e377e73ba4153a546cc0c.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/love_emoji_128.webp",
+   "path": "stickers/stickers/love_emoji_128.webp",
+   "bytes": 69660,
+   "width": 128,
+   "height": 128,
+   "sha256": "00db271dc0fdaeb186c43b4d4526d3ff60e3379735999b57d435b2479c2e4ab3",
+   "thumb": "00db271dc0fdaeb186c43b4d.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/milkspill_emoji_128.webp",
+   "path": "stickers/stickers/milkspill_emoji_128.webp",
+   "bytes": 64674,
+   "width": 128,
+   "height": 128,
+   "sha256": "ec78db262d1efa31cb6a5730178fcac93ead1019792106f949fac20b727aaeea",
+   "thumb": "ec78db262d1efa31cb6a5730.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/mustache_emoji_v2_128.webp",
+   "path": "stickers/stickers/mustache_emoji_v2_128.webp",
+   "bytes": 56768,
+   "width": 128,
+   "height": 128,
+   "sha256": "7f49c3c12033fed902534f4be289e4a3336e74e72645a27f769700796b6207e0",
+   "thumb": "7f49c3c12033fed902534f4b.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/notlistening_emoji_128.webp",
+   "path": "stickers/stickers/notlistening_emoji_128.webp",
+   "bytes": 61334,
+   "width": 128,
+   "height": 128,
+   "sha256": "eab5711bb60574818edc8389ac89a7716945eab9c1482cd0efaf53e9d4384eb7",
+   "thumb": "eab5711bb60574818edc8389.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/rocket_emoji_128.webp",
+   "path": "stickers/stickers/rocket_emoji_128.webp",
+   "bytes": 47596,
+   "width": 128,
+   "height": 128,
+   "sha256": "6bf2efe07597b08f6c782aa0494c4156d530d49b13da5ed39a719128cf2f0e48",
+   "thumb": "6bf2efe07597b08f6c782aa0.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/shrug_emoji_128.webp",
+   "path": "stickers/stickers/shrug_emoji_128.webp",
+   "bytes": 61006,
+   "width": 128,
+   "height": 128,
+   "sha256": "4dc7e24efafd91d48740682b17008c9d09898a2b42c6c541283e89a66f77fa2e",
+   "thumb": "4dc7e24efafd91d48740682b.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/singer_emoji_128.webp",
+   "path": "stickers/stickers/singer_emoji_128.webp",
+   "bytes": 59410,
+   "width": 128,
+   "height": 128,
+   "sha256": "7075bc367534da9aedc3ef0b4a7df03ffb3d64d8ff2e1f5a2d6749cb313f25b3",
+   "thumb": "7075bc367534da9aedc3ef0b.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/sleepy_emoji_128.webp",
+   "path": "stickers/stickers/sleepy_emoji_128.webp",
+   "bytes": 66404,
+   "width": 128,
+   "height": 128,
+   "sha256": "5ab7ffe0f60bbd0a03da9681db3d0e61a9983460d26b4cc40745b194b7bdf2f6",
+   "thumb": "5ab7ffe0f60bbd0a03da9681.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/slipper_emoji_128.webp",
+   "path": "stickers/stickers/slipper_emoji_128.webp",
+   "bytes": 59972,
+   "width": 128,
+   "height": 128,
+   "sha256": "d6f1831b35528b6bf37447ceeb1ce9a3740ff8862d40c87b5933225d7ca53c23",
+   "thumb": "d6f1831b35528b6bf37447ce.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/surprised_emoji_128.webp",
+   "path": "stickers/stickers/surprised_emoji_128.webp",
+   "bytes": 74482,
+   "width": 128,
+   "height": 128,
+   "sha256": "12eae926e38975d3f4bb1a12fe3706944f1ba61f58096a9033d8e68d1e88b700",
+   "thumb": "12eae926e38975d3f4bb1a12.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/sweat_emoji_128.webp",
+   "path": "stickers/stickers/sweat_emoji_128.webp",
+   "bytes": 64532,
+   "width": 128,
+   "height": 128,
+   "sha256": "bfa9ad7fd1259aa6b0040d86a5ee20debd826bef988e642cda64e91c57d0188f",
+   "thumb": "bfa9ad7fd1259aa6b0040d86.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/sweep_emoji_128.webp",
+   "path": "stickers/stickers/sweep_emoji_128.webp",
+   "bytes": 58862,
+   "width": 128,
+   "height": 128,
+   "sha256": "aa531e80968419dc152f7ace047957884b94061dd48fd5d6e57bd76eea70f5f0",
+   "thumb": "aa531e80968419dc152f7ace.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/tea_emoji_128.webp",
+   "path": "stickers/stickers/tea_emoji_128.webp",
+   "bytes": 69262,
+   "width": 128,
+   "height": 128,
+   "sha256": "e1389e73dbf3160b9ac79a228db614518c6863e6c47791ec044f9b6e242a46b7",
+   "thumb": "e1389e73dbf3160b9ac79a22.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/thinking_emoji_128.webp",
+   "path": "stickers/stickers/thinking_emoji_128.webp",
+   "bytes": 66690,
+   "width": 128,
+   "height": 128,
+   "sha256": "4ee7e8c924bcc250cefefc1b423ddc84069279648f2faeb9020f1508a2f98503",
+   "thumb": "4ee7e8c924bcc250cefefc1b.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/whiteflag_emoji_128.webp",
+   "path": "stickers/stickers/whiteflag_emoji_128.webp",
+   "bytes": 54482,
+   "width": 128,
+   "height": 128,
+   "sha256": "c47f39ab2cee2c23fe7a0bd4883af75f2148455db694537402b0aa6943102815",
+   "thumb": "c47f39ab2cee2c23fe7a0bd4.webp"
+  },
+  {
+   "part": "stickers",
+   "name": "stickers/winner_emoji_128.webp",
+   "path": "stickers/stickers/winner_emoji_128.webp",
+   "bytes": 68842,
+   "width": 128,
+   "height": 128,
+   "sha256": "4087d11166d04be05379edfe160c234a32b61d7d0b7cf0f8d1d820ffa8351dcb",
+   "thumb": "4087d11166d04be05379edfe.webp"
+  },
+  {
+   "part": "icons",
+   "name": "gem_blue.webp",
+   "path": "icons/gem_blue.webp",
+   "bytes": 6216,
+   "width": 155,
+   "height": 158,
+   "sha256": "611007ba81eca97c6f4487a793aab7b42e0931575dfd30f7ebd3a3e34c206515",
+   "thumb": "611007ba81eca97c6f4487a7.webp"
+  },
+  {
+   "part": "icons",
+   "name": "ic_coin.webp",
+   "path": "icons/ic_coin.webp",
+   "bytes": 4274,
+   "width": 128,
+   "height": 128,
+   "sha256": "38ab3320bd8e59bb0cddf3fc5de1fec5144162effeffc4feb687bc20dd61053f",
+   "thumb": "38ab3320bd8e59bb0cddf3fc.webp"
+  },
+  {
+   "part": "icons",
+   "name": "ic_medal_gold.webp",
+   "path": "icons/ic_medal_gold.webp",
+   "bytes": 8674,
+   "width": 128,
+   "height": 128,
+   "sha256": "d392ab9d8692d53696c02788236147f4596bd4f4cb19054c8b4863be1057506f",
+   "thumb": "d392ab9d8692d53696c02788.webp"
+  },
+  {
+   "part": "icons",
+   "name": "ic_star.webp",
+   "path": "icons/ic_star.webp",
+   "bytes": 9972,
+   "width": 128,
+   "height": 128,
+   "sha256": "0019149039b47ab7e9890a7f4ae01b7631c6400573b63e3ec89a6b4627fbcbde",
+   "thumb": "0019149039b47ab7e9890a7f.webp"
+  }
+ ]
+}

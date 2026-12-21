@@ -32,6 +32,9 @@ body {
 }
 a { color: #a3671c; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
 a:hover { color: var(--navy); }
+code, .hash { font-family: Consolas, "SFMono-Regular", Menlo, monospace; font-size: .9em; direction: ltr; unicode-bidi: embed; }
+/* The register's Arabic page; the policy pages are in English. */
+[dir="rtl"] body { font-family: "Segoe UI", Tahoma, "Noto Kufi Arabic", "Noto Sans Arabic", "Geeza Pro", Arial, sans-serif; }
 
 /* ── Header band ─────────────────────────────────────────────── */
 .hero {
@@ -52,6 +55,14 @@ a:hover { color: var(--navy); }
   box-shadow: 0 6px 16px rgba(0,0,0,.35);
 }
 .brand small { display: block; font-weight: 500; opacity: .8; font-size: 13px; }
+/* The register's page is in two languages: the brand and the key to the other one share a row. */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.lang {
+  display: inline-block; padding: 6px 14px; border-radius: 999px; font-size: 14px; font-weight: 700;
+  color: var(--navy); background: linear-gradient(180deg, var(--gold-2), var(--gold)); text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0,0,0,.25); white-space: nowrap;
+}
+.lang:hover { color: var(--navy); filter: brightness(1.05); }
 .hero h1 { margin: 26px 0 8px; font-size: clamp(28px, 4.6vw, 40px); line-height: 1.15; }
 .hero .meta { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 14px; opacity: .9; }
 .hero .meta span b { color: var(--gold-2); font-weight: 600; }
@@ -77,7 +88,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 28px 20px 60px; }
 }
 .lead { font-size: 17px; color: var(--ink); }
 .toc h2 { margin-top: 0; font-size: 15px; letter-spacing: .6px; text-transform: uppercase; color: var(--muted); }
-.toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 32px; }
+.toc ol { margin: 0; padding-inline-start: 22px; columns: 2; column-gap: 32px; }
 .toc li { break-inside: avoid; margin: 4px 0; }
 .toc a { text-decoration: none; color: var(--navy); font-weight: 600; }
 .toc a:hover { text-decoration: underline; }
@@ -89,7 +100,7 @@ section h2 {
 }
 section h3 { font-size: 17px; margin: 22px 0 8px; color: var(--navy); }
 p { margin: 10px 0; }
-ul, ol { padding-left: 24px; }
+ul, ol { padding-inline-start: 24px; }
 li { margin: 6px 0; }
 li::marker { color: var(--gold); }
 
@@ -153,6 +164,27 @@ td strong { color: var(--navy); }
 .doc p { margin: 0; color: var(--muted); font-size: 14.5px; }
 .doc .go { display: inline-block; margin-top: 12px; font-weight: 700; color: #a3671c; }
 
+/* ── Design register ─────────────────────────────────────────── */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 14px 0; }
+.stats div { background: #f7f8fc; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.stats b { display: block; font-size: 22px; color: var(--navy); }
+.stats span { font-size: 13px; color: var(--muted); }
+.seal { background: var(--note); border: 1px solid var(--note-line); border-radius: 12px; padding: 14px 18px; margin: 14px 0; word-break: break-all; }
+.seal b { color: var(--navy); }
+.part { margin: 30px 0 10px; }
+.part h3 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 10px; color: var(--navy); font-size: 18px; }
+.part h3 small { color: var(--muted); font-weight: 500; font-size: 14px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); gap: 12px; }
+.tile { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+.tile .pic {
+  aspect-ratio: 4 / 3; display: grid; place-items: center; overflow: hidden;
+  background: repeating-conic-gradient(#eef1f7 0% 25%, #fff 0% 50%) 50% / 18px 18px;
+}
+.tile .pic img { max-width: 100%; max-height: 100%; display: block; }
+.tile .about { padding: 8px 10px 10px; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
+.tile .about .name { color: var(--ink); font-weight: 600; font-size: 13px; word-break: break-word; }
+.tile .about .hash { display: block; margin-top: 4px; color: var(--navy); font-size: 11.5px; word-break: break-all; }
+
 /* ── Footer ──────────────────────────────────────────────────── */
 footer { border-top: 1px solid var(--line); background: #fff; }
 footer .wrap {
@@ -167,11 +199,12 @@ footer a { color: var(--muted); }
   .toc ol { columns: 1; }
   .hero { padding: 28px 16px 24px; }
   main { padding: 20px 16px 48px; }
+  .tiles { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
 }
 
 /* ── Print ───────────────────────────────────────────────────── */
 @media print {
-  .docnav, footer .print-hide { display: none; }
+  .docnav, .lang, footer .print-hide { display: none; }
   body { background: #fff; }
   .hero { background: var(--navy) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .card { box-shadow: none; }
